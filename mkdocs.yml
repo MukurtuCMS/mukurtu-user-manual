@@ -124,8 +124,10 @@ nav:
         - digital-heritage-items/MultipageItems.md 
   - Content Settings:
     - content-settings/index.md
+    - content-settings/CollectionSettings.md
     - content-settings/MultipageItemConfiguration.md
     - content-settings/PersonRoleSettings.md
+    - content-settings/RelatedContentSettings.md
   - Media:
     - media/index.md 
     - media/CreateMediaAssets.md 

@@ -13,7 +13,9 @@ When a user is presented with a media asset that has a content warning, it will 
 
 ![Screenshot of taxonomy triggered warning](../_embeds/warnings1.png)
 
-There are two types of media content warnings: taxonomy triggered warnings and deceased person warnings. Both can be active on one site, and they are configured separately.
+There are two types of media content warnings: taxonomy triggered warnings and deceased person warnings. Both can be active on one site, and they are configured separately. If a media asset has more than one media content warning applied, all of the content warnings will be displayed.
+
+![Screenshot of a media asset with stacked deceased person and taxonomy triggered warnings.](../embeds/warnings4.png)
 
 **Taxonomy triggered warnings**
 
