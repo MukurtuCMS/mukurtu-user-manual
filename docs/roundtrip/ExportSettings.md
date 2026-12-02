@@ -101,8 +101,8 @@ Only fields with **Export** checked are included in the CSV for that content or 
 
 Select "Save" when done.
 
-## Manage saved CSV export settings
+## Manage saved export settings
 
-Every saved setting appears directly on the export page, each with **Edit**, **Duplicate**, and **Delete** actions. Users with the *Administer Import Templates* permission can also select "Manage saved CSV export settings" from the export page to see every saved setting, its visibility, and description in one place.
+Every saved setting appears directly on the export page, each with **Edit**, **Duplicate**, and **Delete** actions. Users with the *Administer Import Templates* permission can also select "Manage saved  export settings" from the export page to see every saved setting, its visibility, and description in one place.
 
 ![The Export Settings page, listing the four default settings with their Edit, Duplicate, and Delete actions.](../_embeds/export-settings-collection-01.png)
