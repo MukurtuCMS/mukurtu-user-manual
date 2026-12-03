@@ -33,6 +33,8 @@ A database server using the `utf8mb4` character set and `utf8mb4_general_ci` col
 
 Private files correctly configured outside the webroot and referenced in `web/sites/default/settings.php`.
 
+`$settings['enable_html5_validation'] = FALSE;` in `web/sites/default/settings.php`, so forms show Mukurtu's error messages instead of the browser's. Drupal 12 makes this the default.
+
 A system cron job that runs `drush cron`.
 
 Recommended media tools:
