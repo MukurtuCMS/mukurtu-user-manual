@@ -22,7 +22,7 @@ By default, both the item's related content and all content that includes the it
 
 ## Sidebar preview
 
-Optionally, users can choose to configure a sidebar preview that displays either a link to the related content or as a thumbnail in a collapsable list above the sidebar on content pages. The full related content section still appears in the main content.
+Optionally, users can choose to configure a sidebar preview that displays either a link to the related content or as a thumbnail in a collapsable list in the sidebar on content pages. The full related content section still appears in the main content.
 
 You can enable the sidebar preview for each content type by selecting the option you prefer from the dropdown menu and selecting the "Save configuration" button. 
 
