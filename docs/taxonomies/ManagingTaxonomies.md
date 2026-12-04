@@ -33,7 +33,7 @@ Here are some terms created in the *keyword* taxonomy
 ## Viewing taxonomy pages
 
 Each vocabulary can be viewed on its own public page at `/taxonomy/{vocabulary}` for example, `mymukurtusite.org/taxonomy/keywords`
-Nested vocabularies retain their structure, with short vocabularies displaying a plain list and longer vocabularies displays a filter box and letter links. Deeper levels of nesting can be expanded by selecting the + button. Only accessible terms are visible. Terms that are used solely in strict protocols will not be visible to users without protocol access.
+Nested vocabularies retain their structure, with short vocabularies displaying a plain list and longer vocabularies displays a filter box and letter links. Deeper levels of nesting can be expanded by selecting the + button. Users can only see terms that are included in content that they can access.
 
 ![A short list of nested terms](../_embeds/nested-tax-05.png)
 ![A longer list of nested terms with a filter box and letter links](../_embeds/nested-tax-12.png)
@@ -48,7 +48,7 @@ Nested vocabularies retain their structure, with short vocabularies displaying a
 
     ![The add term form filled out. The save button is highlighted](../_embeds/manage-tax-19.png)
 
-3. A page will reload and a success message will be displayed
+3. A page will reload and a success message will be displayed.
 
     ![The add term form with a success message displayed](../_embeds/manage-tax-20.png)
 

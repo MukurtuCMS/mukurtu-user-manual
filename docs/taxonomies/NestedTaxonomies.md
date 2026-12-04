@@ -79,7 +79,7 @@ Taxonomic fields (fields that reference a taxonomy) display the vocabulary list 
 ![The location field once a term is selected. The path is displayed alongside the term](../_embeds/nested-tax-07.png)
 
 ### Categories and languages
-Nested categories appear as nested checkboxes in the digital heritage item form. nested languages appear as nested radio dials in the dictionary word form. 
+Nested categories appear as nested checkboxes in the digital heritage item form. Nested languages appear as nested radio dials in the dictionary word form. 
 ![The categories field of a digital heritage item in its nested structure](../_embeds/nested-tax-08.png)
 
 ### Search facets
