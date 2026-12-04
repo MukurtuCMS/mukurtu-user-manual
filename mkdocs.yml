@@ -152,6 +152,7 @@ nav:
     - taxonomies/index.md
     - taxonomies/ManagingTaxonomies.md
     - taxonomies/ManageTaxonomyPages.md
+    - taxonomies/NestedTaxonomies.md
   - User Management:
     - users/index.md 
     - users/creating-account-site-wide.md 
