@@ -111,7 +111,7 @@ Sample sentences can be used to demonstrate use of the word. You may add an unli
        
 2. Select **Add Media** to add a recording. Only one recording per sentence can be added.
 
-3. To add additional sample sentences, select **Add Sample Sentence**. Sample sentences can be reordered by selecting the arrow and dragging it up or down. You can also collapse and expand them.
+3. To add additional sample sentences, select **Add Sample Sentence**. Sample sentences can be reordered by selecting the arrow and dragging it up or down.
 
 4. To remove a sample sentence, select "Remove" in the top right corner of the sample sentence field. Select "Confirm Removal" to confirm.
 
@@ -152,7 +152,7 @@ Include as many contributors as needed. Select existing contributors or add new 
 
 Word entries are multiple entries that appear under one term. This allows you to capture additional meanings, conjugations, gendered or plural forms, etc. The metadata for a word entry is the same metadata in the Mukurtu Essentials tab, with the exception of cultural protocols, sharing setting, language, and glossary entry since those apply to the dictionary word as a whole. Please refer to [Mukurtu Essentials](CreateDictionaryWord.md#mukurtu-essentials).
 
-You can add an unlimited amount of word entries by selecting **Add Word Entries** at the bottom of the word entry tab. Word entries can be collapsed to view all word entries at once. Drag and drop or selet the left-hand arrows to reorder.
+You can add an unlimited amount of word entries by selecting **Add Word Entries** at the bottom of the word entry tab.
 
 
 ## Additional Fields
