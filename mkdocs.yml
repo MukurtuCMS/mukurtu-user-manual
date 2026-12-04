@@ -121,7 +121,10 @@ nav:
       - digital-heritage-items/UnderstandCommunityRecords.md
       - digital-heritage-items/CreateCommunityRecord.md
     - Multipage Items:
-        - digital-heritage-items/MultipageItems.md 
+        - digital-heritage-items/MultipageItems.md
+    - Articles:
+      - articles/index.md
+      - articles/CreateArticle.md
   - Content Settings:
     - content-settings/index.md
     - content-settings/CollectionSettings.md
