@@ -18,7 +18,7 @@ tags:
     !!! tip
         SoundCloud assets can be tracks, playlists, or albums.
 
-4. Enter the name of your SoundCloud asset is automatically generated. If necessary, you can edit the name of your SoundCloud asset by editing the text in the *Name* field.
+4. The name of your SoundCloud asset is automatically generated from the track title. If necessary, you can edit the name of your SoundCloud asset by editing the text in the *Name* field.
 
     - This is a required field.
 
