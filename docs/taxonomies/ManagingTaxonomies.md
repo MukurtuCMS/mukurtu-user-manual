@@ -30,6 +30,14 @@ Here are some terms created in the *keyword* taxonomy
 
 ![The keyword taxonomy list with terms "food," and "recipes"](../_embeds/manage-tax-03.png)
 
+## Viewing taxonomy pages
+
+Each vocabulary can be viewed on its own public page at `/taxonomy/{vocabulary}` for example, `mymukurtusite.org/taxonomy/keywords`
+Nested vocabularies retain their structure, with short vocabularies displaying a plain list and longer vocabularies displays a filter box and letter links. Deeper levels of nesting can be expanded by selecting the + button. Only accessible terms are visible. Terms that are used solely in strict protocols will not be visible to users without protocol access.
+
+![A short list of nested terms](../_embeds/nested-tax-05.png)
+![A longer list of nested terms with a filter box and letter links](../_embeds/nested-tax-12.png)
+
 ## Add a taxonomy term
 
 1. To add a new term, select "Add Term"
