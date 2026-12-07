@@ -34,9 +34,6 @@ Your new workflow appears in the table on the **Publishing workflow** page.
 !!! tip
     You can also duplicate an existing workflow, including the default or editorial workflow, as a starting point. Select "Duplicate" in the *Actions* column next to the workflow you want to copy. The copy is named "Copy of" followed by the original workflow's name.
 
-!!! warning
-    Making a custom workflow active doesn't apply it to any content type. Content keeps using the default content workflow. Contact your site administrator if you need a custom workflow applied to content.
-
 ## Edit or delete a workflow
 
 Custom workflows can be edited or deleted using the "Edit" and "Delete" links in the *Actions* column.
