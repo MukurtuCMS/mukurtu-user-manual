@@ -10,7 +10,9 @@ tags:
 
 You can organize communities into top-level and sub-communities. This is most commonly used in particularly large sites to indicate the organizational structure of a complex group of communities. For example, in a site where there is an organization that has independent departments set up as communities (eg: a national museum with their archives department and collections department as communities), this would allow you to indicate a hierarchical connection between these communities.
 
-The result of this is that only the top-level community will be displayed on the home page and communities browse page. The sub-communities will be listed on the top-level community's page. All communities in this arrangement retain their independent protocols and membership; this only affects the visual arrangement of the communities.
+You can also hide communities from display on the communities browse page and in the browse by community block. This can be useful for administrative communities or communitiess without a thumbnail.
+
+The result of this is that only the top-level listed communities will be displayed on the home page and communities browse page. The sub-communities will be listed on the top-level community's page. Community pages for unlisted communities will still be accessible to community members. All communities in this arrangement retain their independent protocols and membership; this only affects the visual arrangement of the communities.
 
 1. From the dashboard, under communities, select **community organization**.
 
@@ -24,19 +26,24 @@ The result of this is that only the top-level community will be displayed on the
 
     ![Screenshot of the communities list with the communities rearranged. The save button is highlighted with a red box.](../_embeds/community-organization2.png)
 
+4. The **Show in Listings** column allows you to choose which communities are displayed in the Browse by Communiy block and on the Communities page. They are set to display by default. Uncheck the box to hide them from display. 
+
+    ![The community organization page with Show in Listings unchekced for Community 3](../_embeds/community-organization3.png)
+
 4. When you are satisfied with your arrangement, select Save.
 
 The community organization page will reload with the new community arrangement. 
-    
-![Screenshot of community list in their new order, ](../_embeds/community-organization3.png)
 
-Top level communities will be visible on the Community page
+Top level, listed communities will be visible on the Community page.
 
 ![Screenshot of community page with new order](../_embeds/community-organization4.png)
  
 Sub-communities will be displayed in the sidebar of their parent community.
 
 ![Screenshot of parent community page with child community in sidebar](../_embeds/community-organization5.png)
+
+Unlisted communities will not be displayed, but community pages are still available to members.
+
 
 
 
