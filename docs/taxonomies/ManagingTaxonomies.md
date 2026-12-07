@@ -30,6 +30,14 @@ Here are some terms created in the *keyword* taxonomy
 
 ![The keyword taxonomy list with terms "food," and "recipes"](../_embeds/manage-tax-03.png)
 
+## Viewing taxonomy pages
+
+Each vocabulary can be viewed on its own public page at `/taxonomy/{vocabulary}` for example, `mymukurtusite.org/taxonomy/keywords`
+Nested vocabularies retain their structure, with short vocabularies displaying a plain list and longer vocabularies displays a filter box and letter links. Deeper levels of nesting can be expanded by selecting the + button. Users can only see terms that are included in content that they can access.
+
+![A short list of nested terms](../_embeds/nested-tax-05.png)
+![A longer list of nested terms with a filter box and letter links](../_embeds/nested-tax-12.png)
+
 ## Add a taxonomy term
 
 1. To add a new term, select "Add Term"
@@ -40,7 +48,7 @@ Here are some terms created in the *keyword* taxonomy
 
     ![The add term form filled out. The save button is highlighted](../_embeds/manage-tax-19.png)
 
-3. A page will reload and a success message will be displayed
+3. A page will reload and a success message will be displayed.
 
     ![The add term form with a success message displayed](../_embeds/manage-tax-20.png)
 
@@ -94,13 +102,13 @@ You may want to merge multiple taxonomy terms together. For example, different u
 
 1. From the appropriate taxonomy list, below the taxonomy name, select "Merge".
 
-    ![The taxonomy list with the "mergeʻ button highlighted](../_embeds/manage-tax-10.png)
+    ![The taxonomy list with the merge button highlighted](../_embeds/manage-tax-10.png)
 
-2. To choose the terms you want to merge together, use the checkboxes to select them. Select "Next" at the top of the page.
-    - To merge multiple terms into a new target term, select all terms to merge here. The new target term will be created on the next page.
-    - To merge one or more terms into another existing target term, select them here. The target term will be selected on the next page, do not select it now.
+2. To choose the terms you want to merge together, select the field to view existing terms. 
 
-    ![The keyword taxonomy page listing all terms. Some terms are selected for merging.](../_embeds/manage-tax-11.png)
+     - Select the terms you wish to merge.The target term will be selected/created on the next page, do not select it now. Select "Next."
+     
+    ![The keyword taxonomy merge page listing all terms. Some terms are selected for merging.](../_embeds/manage-tax-11.png)
 
 3. Either enter a new target term or select an existing target term. Select "Merge terms" at the bottom of the page.
     - To merge the selected terms into a new target term, enter it in the "New term" field.

@@ -1,6 +1,6 @@
 ---
 tags:
-    - digital heritage item
+    - digital heritage items
     - content
 ---
 # Multipage Items
@@ -45,11 +45,11 @@ You can add existing digital heritage items to multipage items.
 
     ![Screenshot of a page of the multipage item with the edit button highlighted.](../_embeds/multipage6.png)
 
-2. Select the "Select Content" button to add additional digital heritage items to add to your multipage item.
+2. Select the "Select pages" button to add additional digital heritage items to add to your multipage item.
 
     ![Screenshot of a page of the multipage item with the select content button highlighted.](../_embeds/multipage8.png)
 
-3. Select the checkbox by the digital heritage item or items you want to assign to your multipage item. Select the "Add content" button.
+3. Select the checkbox by the digital heritage item or items you want to assign to your multipage item. Select the "Select entities" button.
 
     ![Screenshot of a page of the multipage item with the edit button highlighted.](../_embeds/multipage9.png)
 
@@ -61,7 +61,10 @@ You can add existing digital heritage items to multipage items.
 
     ![Screenshot of a page of the multipage item with the edit button highlighted.](../_embeds/multipage7.png)
 
-2. New pages are created as additional digital heritage items. Select which type of content to use for your new page.
+2. New pages are created as additional digital heritage items, but you can configure multipage items to include other content Select which type of content to use for your new page.
+
+    !!! Tip
+        Digital Heritage items are the default multipage item content type, but you can configure multipage items to include other content types. See [Configure Multipage Items](../content-settings/MultipageItemConfiguration.md)
 
     ![Screenshot of the content selection form for adding new pages with the digital heritage link is highlighted.](../_embeds/multipage10.png)
 
