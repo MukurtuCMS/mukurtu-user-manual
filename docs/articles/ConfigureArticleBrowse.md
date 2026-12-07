@@ -7,9 +7,13 @@ tags:
 !!! roles "User roles" 
     Mukurtu manager
 
+## Add an articles browse page
+
 For instructions on how to add a browse page for your Articles, refer to [Configure Site Navigation](../look-and-feel/ConfigureSiteNavigation.md). 
 
 ![Screenshot of the articles browse page.](../_embeds/articlebrowse1.png)
+
+## Add a Latest Articles block 
 
 Mukurtu managers can also add a Latest Articles block to their landing page or basic pages using the instructions included in the [Configure Blocks](../look-and-feel/ConfigureBlocks.md) article. 
 
