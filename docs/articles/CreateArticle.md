@@ -7,7 +7,7 @@ tags:
 !!! roles "User roles" 
     Mukurtu manager
 
-To create an article, navigate to your left-hand admin menu and select the "+" icon, then select the **Article** link.
+To create an article, navigate to your left-hand admin menu and select the "+" icon, then select the **Article** link. 
 
 ![Screenshot of the admin menu with the create menu expanded and the create icon and article link highlighted.](../_embeds/article1.png)
 
@@ -23,11 +23,15 @@ Select **Edit summary** to display the *Summary* field. Use the optional *Summar
 
 - This field is limited to 255 characters. 
 
+![Screenshot of the title and body sections with the "Edit summary" link highlighted.](../_embeds/article3.png)
+
 ## Body
 
 Enter text or media assets in the *Body* field. This is a full text HTML field that can support images, documents, audio or video recordings, or embeds. 
 
 To add media, select the "Insert Media" icon from the field's toolbar. Follow the steps in the [Media Assets](#media-assets) section of this article to select media assets or to add new media assets to your library.
+
+![Screenshot of the body section with included media assets.](../_embeds/article5.png)
 
 ## Media assets
 
@@ -44,3 +48,5 @@ Use the *Article tags* field to add any tags to your article.
 - They are only applicable to articles. 
 - Consider adding 3-5 article tags to your article by selecting existing tags or adding new ones. Drag to reorder tags. Select the "x" to delete.
 - This field feeds into the Article tags taxonomy.
+
+![Screenshot of the media assets and article tags section of the article.](../_embeds/article6.png)

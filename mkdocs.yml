@@ -111,7 +111,7 @@ nav:
       - place-records/CreatePlaceRecord.md
       - place-records/ConfigurePlaceRecord.md
     - Collections:
-      - collections/index.md.md
+      - collections/index.md
       - collections/CreateCollection.md 
       - collections/AddandArrangeCollections.md
       - collections/SubcollectionOrganization.md
@@ -125,6 +125,7 @@ nav:
     - Articles:
       - articles/index.md
       - articles/CreateArticle.md
+      - articles/ConfigureArticleBrowse.md
   - Content Settings:
     - content-settings/index.md
     - content-settings/CollectionSettings.md
