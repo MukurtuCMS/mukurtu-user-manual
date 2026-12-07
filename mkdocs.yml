@@ -246,18 +246,18 @@ nav:
   - Publication Tools:
     - Publishing Workflows:
       - publishing-workflows/UnderstandingPublishingWorkflows.md
-      - publishing-workflows/ConfiguringPublishingWorkflows.md
-      - publishing-workflows/UsingDefaultWorkflow.md
-      - publishing-workflows/UsingEditorialWorkflow.md
+      - publishing-workflows/ConfigurePublishingWorkflows.md
+      - publishing-workflows/UseDefaultWorkflow.md
+      - publishing-workflows/UseEditorialWorkflow.md
     - Submission Forms:
       - submission-forms/UnderstandingSubmissionForms.md
-      - submission-forms/UsingSubmissionForms.md
-      - submission-forms/ReviewingSubmittedContent.md
+      - submission-forms/UseSubmissionForms.md
+      - submission-forms/ReviewSubmittedContent.md
     - Comments:
       - comments/UnderstandingComments.md
-      - comments/ConfiguringComments.md
-      - comments/UsingComments.md
-      - comments/ReviewingComments.md
+      - comments/ConfigureComments.md
+      - comments/UseComments.md
+      - comments/ReviewComments.md
   - Mukurtu 3 Migration:
     - migration/index.md
     - Pre-Migration:

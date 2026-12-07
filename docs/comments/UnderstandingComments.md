@@ -14,7 +14,7 @@ Mukurtu can let users leave comments on content, similar to a discussion thread 
 
 ## Two layers of settings
 
-- **Site-wide settings** set the baseline for the whole site: whether commenting is on at all, whether comments require approval before they're visible, and whether visitors (people without an account) can view or post comments. See [Configuring Comments](ConfiguringComments.md).
+- **Site-wide settings** set the baseline for the whole site: whether commenting is on at all, whether comments require approval before they're visible, and whether visitors (people without an account) can view or post comments. See [Configuring Comments](ConfigureComments.md).
 - **Cultural protocol settings** let each protocol tighten those defaults for its own content. See the *Comment Settings* section of [Editing Cultural Protocol Settings](../communities-cultural-protocols-categories/EditCulturalProtocolSettings.md#comment-settings).
 
 When an item belongs to multiple cultural protocols, or a protocol setting disagrees with the site-wide setting, the most restrictive option always wins. A protocol can require approval even if the site-wide setting doesn't, and can further restrict who may view or leave comments, but it can never loosen a restriction the site-wide settings or another one of the item's protocols already impose.
@@ -25,4 +25,4 @@ Viewing and posting comments are controlled separately. Authenticated users' acc
 
 ## Approval
 
-When approval is required, a new comment isn't visible to other users until a reviewer approves it. See [Using Comments](UsingComments.md) for what a commenter sees when this happens, and [Reviewing Comments](ReviewingComments.md) for how a reviewer approves or removes a pending comment.
+When approval is required, a new comment isn't visible to other users until a reviewer approves it. See [Using Comments](UseComments.md) for what a commenter sees when this happens, and [Reviewing Comments](ReviewComments.md) for how a reviewer approves or removes a pending comment.

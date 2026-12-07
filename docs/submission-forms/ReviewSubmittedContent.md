@@ -5,12 +5,12 @@ tags:
     - content
 ---
 
-# Reviewing Submitted Content
+# Review Submitted Content
 
 !!! roles "User roles" 
     Mukurtu manager
 
-Content submitted through a [submission form](UsingSubmissionForms.md) doesn't publish automatically — it waits in a review queue until someone checks it over.
+Content submitted through a [submission form](UseSubmissionForms.md) doesn't publish automatically — it waits in a review queue until someone checks it over.
 
 ## Find the Pending Submissions queue
 

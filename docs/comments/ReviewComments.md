@@ -5,7 +5,7 @@ tags:
     - content
 ---
 
-# Reviewing Comments
+# Review Comments
 
 !!! roles "User roles" 
     Mukurtu manager, Protocol steward, Language steward

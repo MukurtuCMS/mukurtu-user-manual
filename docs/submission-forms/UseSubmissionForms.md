@@ -5,7 +5,7 @@ tags:
     - content
 ---
 
-# Using Submission Forms
+# Use Submission Forms
 
 !!! roles "User roles" 
     Authenticated users, Visitors

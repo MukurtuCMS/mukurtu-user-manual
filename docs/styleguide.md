@@ -97,10 +97,13 @@ tags:
      - multilingual
      - notifications
      - person records
+     - publication tools
+     - publishing workflows
      - search
      - security
      - site maintenance
      - structure
+     - submission forms
      - taxonomies
      - user roles and responsibilities
      - workflows

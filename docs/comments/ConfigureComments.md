@@ -5,7 +5,7 @@ tags:
     - content
 ---
 
-# Configuring Comments
+# Configure Comments
 
 !!! roles "User roles" 
     Mukurtu manager

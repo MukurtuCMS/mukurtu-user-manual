@@ -5,7 +5,7 @@ tags:
     - content
 ---
 
-# Using Comments
+# Use Comments
 
 !!! roles "User roles" 
     Authenticated users, Visitors
