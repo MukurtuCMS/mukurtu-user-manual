@@ -55,6 +55,10 @@ tags:
 
     ![Screenshot of the browse by map block](../_embeds/block18.png)
 
+- Latest Articles: This block features the latest articles to be published. Articles are automatically added to this block when they are created.
+
+    ![Screenshot of the latest articles block](../_embeds/articlebrowse2.png)
+
 - Mukurtu Categories: This block features all of the categories on your site and includes the category name and thumbnail. If a category thumbnail has not been included, the default category thumbnail will be featured. Categories are automatically added to this block when they are created.
 
     ![Screenshot of the Categories block](../_embeds/block5.png)
