@@ -25,7 +25,7 @@ Content you've submitted stays in the **In progress** section of **My content** 
 !!! roles "User roles" 
     Protocol steward, Language steward
 
-Stewards find content waiting for them in the **Review queue**. From your **Dashboard**, under **Notifications & Review**, select **Review queue**, or go directly to `/review-queue`. The review queue is only available while the editorial workflow is active.
+Stewards find content waiting for them in the **Review queue**. From your **Dashboard**, under **Notifications & Review**, select **Review queue**, or go directly to `/review-queue`. The review queue is available while the active workflow has a review state, such as the editorial workflow's Awaiting Review.
 
 The review queue lists content that's awaiting review or needs edits, in the cultural protocols you steward.
 
