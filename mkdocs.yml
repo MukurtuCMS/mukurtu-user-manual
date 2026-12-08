@@ -111,7 +111,7 @@ nav:
       - place-records/CreatePlaceRecord.md
       - place-records/ConfigurePlaceRecord.md
     - Collections:
-      - collections/index.md.md
+      - collections/index.md
       - collections/CreateCollection.md 
       - collections/AddandArrangeCollections.md
       - collections/SubcollectionOrganization.md
@@ -121,7 +121,11 @@ nav:
       - digital-heritage-items/UnderstandCommunityRecords.md
       - digital-heritage-items/CreateCommunityRecord.md
     - Multipage Items:
-        - digital-heritage-items/MultipageItems.md 
+        - digital-heritage-items/MultipageItems.md
+    - Articles:
+      - articles/index.md
+      - articles/CreateArticle.md
+      - articles/ConfigureArticleBrowse.md
   - Content Settings:
     - content-settings/index.md
     - content-settings/CollectionSettings.md
