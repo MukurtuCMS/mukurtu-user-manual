@@ -51,7 +51,7 @@ Any unpublished state other than Draft and Archived works as a review state, lik
 !!! roles "User roles"
     Mukurtu manager
 
-On a workflow's edit page, the **Transition permissions** section has two tables: *Site roles* and *Protocol roles*. Each row is a transition, and each column is a role. Select a checkbox to let that role use the transition, then select "Save". A protocol role applies only in the cultural protocols where a user has that role. Administrators can use every transition, so they aren't listed.
+On a workflow's edit page, the **Transition permissions** section has two tables: *Site roles* and *Protocol roles*. Each row is a transition, and each column is a role. Select a checkbox to let that role use the transition, then select "Save". A protocol role applies only in the cultural protocols where a user has that role. Administrators can use every transition, so they aren't listed. A transition you add starts with no roles selected, so only administrators can use it until you select roles here. Users only see the review panel's note box and buttons on an item when they can use at least one transition out of its current state.
 
 ## Edit or delete a workflow
 
