@@ -129,6 +129,7 @@ nav:
   - Content Settings:
     - content-settings/index.md
     - content-settings/CollectionSettings.md
+    - content-settings/ConfigureCommunityRecords.md
     - content-settings/MultipageItemConfiguration.md
     - content-settings/PersonRoleSettings.md
     - content-settings/RelatedContentSettings.md
