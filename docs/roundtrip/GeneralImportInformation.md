@@ -12,12 +12,14 @@ See [CSV Templates](CSVTemplates.md) for how to look up a content type's fields 
 
 ## Identifiers: Name, ID, UUID, Import ID
 
-There are four kinds of identifiers that are used in various roundtrip tasks. A spreadsheet used in import should only ever include one of these identifier fields at a time.
+There are four kinds of identifiers that are used in various roundtrip tasks. To update existing items, Mukurtu finds each one by its ID, or by its UUID if the ID is blank. A row with neither creates a new item. Exported spreadsheets include both ID and UUID columns, so you can import them again as is.
 
 - Name/Title/Term/Label
     - All content will have a name, title, term, label, or other field, created by users.
     - In many cases you can reference existing site content, or content within the same import by it's name instead of an abstract identifier. This requires that the names are unique. If names are not unique (eg: if two communities have protocols simply named "Public", you would need to refer to the public protocols by their ID instead.)
     - When creating new content or uploading new media through an import, you can almost always rely on the name field instead of having to provide a separate identifier.
+    - Names are matched regardless of capitalization. If a name matches more than one item, the row fails, and you need to use the ID.
+    - Names only identify referenced items. They never select an existing item to update.
 - Import ID
     - Created by users for referencing across spreadsheets within the same import, for example connecting paragraphs to their parent content (like dictionary words and their word entries).
     - They can be any text string and are intended to be easy to reference across sheets.
@@ -38,25 +40,17 @@ There are four kinds of identifiers that are used in various roundtrip tasks. A 
 
 All import sheets can include an optional *Authored by* field. This is used to indicate which user is responsible for creating the imported content. It can be useful to identify content authors and to track the revision history of content as it is changed.
 
-- The *Authored by* field can reference any valid username.
-- The user running the import MUST have correct protocol permissions for all content and protocols referenced in the sheet.
-- If a user is listed as the author of content and later loses permission to access the content due to protocol membership changes, then they cannot access the content. Being the author of content does not bypass over override protocol access controls.
+- The *Authored by* field can reference any valid username or user ID.
+- The user running the import MUST have correct protocol permissions for all content and protocols referenced in the sheet. Otherwise, the row fails.
+- Mukurtu checks protocol permissions for the user running the import, not for the author. Being the author of content does not bypass or override protocol access controls: if the author isn't a member of the content's protocols, or later loses that membership, they cannot access the content.
 
-**If no author is provided** (if the field is empty, omitted entirely, or does not reference a valid username)
-
-- The user running the import is listed as the author.
-
-**If an author with correct protocol permissions is provided, AND the user running the import has correct protocol permissions**
-
-- The user identified in the *Authored by* field is listed as the author.
-
-**If an author with correct protocol permissions is provided, BUT the user running the import does NOT have correct protocol permissions**
-
-- The import will fail with a community membership error. The user running the import MUST have correct protocol permissions.
-
-**If an author with INCORRECT protocol permissions is provided, BUT the user running the import DOES have correct protocol permissions**
+**If no author is provided** (the field is empty, omitted entirely, or does not match a valid username or user ID)
 
 - The user running the import is listed as the author.
+
+**If a valid author is provided**
+
+- That user is listed as the author, even if they can't access the content's protocols.
 
 ## Paragraphs
 

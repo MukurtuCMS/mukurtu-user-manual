@@ -19,14 +19,14 @@ Select a content type, media type, or other importable type to see its field lis
 ![The Import - File Formats page, listing every importable type grouped by category.](../_embeds/import-format-listing-01.png)
 
 !!! tip
-    Taxonomy vocabularies are grouped into two representative entries: **Category** (which has its own thumbnail image field) and **Other Taxonomies** (covering every other vocabulary, which all share the same fields). This grouping is specific to this reference page — when configuring an actual import, you'll choose the real vocabulary. See [Importing Taxonomy Terms](ImportingTaxonomyTerms.md).
+    Taxonomy vocabularies are grouped into two representative entries: **Category** (which has its own thumbnail image field) and **Other Taxonomies** (covering the other vocabularies, most of which share the same fields). This grouping is specific to this reference page. When configuring an actual import, you'll choose the real vocabulary. See [Importing Taxonomy Terms](ImportingTaxonomyTerms.md).
 
 ## Required and optional fields
 
 Each type's field list is split into **Required Fields** and **Optional Fields** tables. Both list the field's name, a description of what it's for, and its expected import format (for example, a date format or a list of valid values).
 
 !!! requirement
-    At least one field must be mapped to uniquely identify each row: ID, UUID, or a unique field such as the title or name. ID and UUID always appear as optional individually, since leaving both blank means the row will be treated as new content, but you still need one of the three to identify existing rows if you're updating content.
+    At least one field must be mapped to uniquely identify each row: ID, UUID, or a unique field such as the title or name. ID and UUID always appear as optional, since a row with both left blank is imported as new content. To update existing items, include the ID or UUID column. Titles and names never select an existing item to update.
 
 ![The Required Fields table for Digital Heritage, showing the identifier note and the Field, Field Description, and Import Format Description columns.](../_embeds/import-format-fields-01.png)
 
