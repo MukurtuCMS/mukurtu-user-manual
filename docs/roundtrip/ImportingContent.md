@@ -16,16 +16,21 @@ To import content, go to `/admin/import` or from the dashboard, select **Import*
 
 ![The dashboard with the import link highlighted.](../_embeds/import-content-01.png)
 
-The import page has two upload fields. The **metadata files** field is for metadata sheets only. The **media/binary files** field is for media or binary files that are referenced in the metadata sheets. You can upload multiple files in each field. 
+The import page has two upload fields:
+
+- **Metadata Files**: your metadata sheets. You can upload CSV, XLSX or ODS files. Each sheet in a workbook is imported as a separate file.
+- **Media/Binary Files**: the media or binary files referenced in your metadata sheets. The maximum size per file is shown under the field.
+
+You can upload multiple files in each field.
 
 !!! requirement
     To upload media, you must upload an accompanying metadata sheet for the media asset that is separate from the content item. See [Importing Media Assets](../roundtrip/MediaFormatsFields.md) for instructions.
 
-1. Under **metadata files** select "choose files." Select the file(s) you would like to upload. 
+1. Under **Metadata Files**, select "Choose files" and select the sheets to upload.
 
-2. Under **media/binary files** select "choose files." Select the media file(s) you would like to upload.
+2. Under **Media/Binary Files**, select "Choose files" and select the media files to upload.
 
-Any combination of metadata sheets and supported media assets can be selected. When you are done, select "Next" to continue on to the file configuration page.
+When you are done, select "Next". To clear your uploads and start over, select "Reset".
 
 ![The import page showing two spreadsheets and 2 media assets selected for upload](../_embeds/import-content-02.png)
 
@@ -35,16 +40,25 @@ Once your files are uploaded, you need to select your desired import mapping. Yo
 
 ![The file configuration page showing the spreadsheet file name, the import configuration drop down menu and the customize settings button](../_embeds/import-content-03.png)
 
+Files are imported top to bottom. To change the order, drag the rows. Mukurtu also imports a file before any file that references it, so for example media assets are created before the content that uses them.
+
 ## Review and run import
-If you saved your template, you will now see it selected in the import configuration dropdown menu with a summary of the content type, number of fields mapped, and number of fields ignored. If you need to make additional changes, select "Customize Settings" to return to the import template. When you are ready to proceed with the import, select "Review Import."
+After you choose a template, the file configuration page shows the content type and how many of its importable fields are mapped, for example "12 of 20 importable fields mapped (3 columns are not recognized)". To change the mapping, select "Customize Settings". When you're ready, select "Review Import".
 
 ![The updated file configuration page showing count of mapped fields and the newly saved template](../_embeds/import-content-12.png)
 
-The import review page lists all included metadata, media files and configurations. If everything looks correct, select "Start Import."
+The review page lists each file with its import settings, destination type and number of rows.
+
+!!! warning
+    Once you start an import, you can't stop it, and there is no way to roll it back.
+
+If everything looks correct, select "Start Import". Large imports run in batches with a progress bar.
 
 ![The import review page listing metadata and media files. The start import button is highlighted.](../_embeds/import-content-13.png)
 
-The import will run. When complete, a results page will populate with a success message and a list of items that imported successfully. The status column indicates new, updated and unchanged items. Select the titles to view each item.
+When the import finishes, the results page shows "All files imported successfully." or "Some files failed to import." and lists the imported items. The status column shows new, updated and unchanged items. Select a title to view the item. If any rows failed, the **Failed files** table lists each file with its errors, starting with the spreadsheet row number (for example, "Row 4: ...").
+
+To import more files, select "Start a new import". To go back to your uploaded files, select "Return to Uploaded Files".
 
 ![The results page with a success message and list of imported items](../_embeds/import-content-14.png)
 
