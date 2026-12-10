@@ -108,3 +108,6 @@ Transcription - A short text transcription of the audio file. This is used as t
 ### Images
 
 Alternative text - A short description of the image used by screen readers and displayed when the image is not loaded. This is important for accessibility. 
+
+### 3D Media
+

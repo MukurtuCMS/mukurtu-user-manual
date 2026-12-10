@@ -144,6 +144,7 @@ nav:
       - media/ByTypeMediaUpload/RemoteVideo.md
       - media/ByTypeMediaUpload/SoundCloud.md
       - media/ByTypeMediaUpload/Video.md
+      - media/ByTypeMediaUpload/3DModel.md
     - media/MediaAssetMetadata.md
     - media/MediaAssetFileFormats.md 
     - media/ManageMediaAssets.md
