@@ -76,7 +76,7 @@ Most sites will use the provided landing page, but if your landing page has been
 
     ![Screenshot of the landing page with the layout button highlighted.](../_embeds/landing20.png)
 
-3. Add your sections and blocks. For more information on adding sections and blocks, refer to the [Add a Section](#add-a-section) and [Add a Block](#add-a-block) sections of this article.
+3. Add your sections and blocks. For more information on adding sections and blocks, refer to the [Add a Section](#add-a-section) and [Add and Configure Blocks](#add-and-configure-blocks) sections of this article.
 4. Select "Save" to save your landing page. 
 5. Copy the new landing page extension from your navigation bar. 
 

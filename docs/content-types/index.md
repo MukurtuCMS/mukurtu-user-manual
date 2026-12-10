@@ -122,7 +122,7 @@ This action walks you through the export settings to export metadata, or metadat
 
 1. Select "Export" from the action menu
 
-2. Select the desired export settings See [Export Settings]ADD LINK
+2. Select the desired export settings See [Export Settings](../roundtrip/ExportSettings.md)
 
 3. Select "Start export"
 

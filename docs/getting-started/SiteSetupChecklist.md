@@ -57,11 +57,11 @@ If not already set during site installation, you can configure your site name an
 
 ### Change site logo
 
-You can replace the Mukurtu logo with your organizational or community logo. For instructions, refer to [Configure Logos](../look-and-feel/ConfigureLogo.md).
+You can replace the Mukurtu logo with your organizational or community logo. For instructions, refer to [Configure Logos](../configure-site-branding/ConfigureLogo.md).
 
 ### Configure landing page
 
-You can configure the landing page to welcome and orient your users. For instructions, refer to [Configure Landing Page](../look-and-feel/ConfigureLandingPage.md).
+You can configure the landing page to welcome and orient your users. For instructions, refer to [Configure Landing Page](../configure-site-branding/ConfigureLanding.md).
 
 ### Create an about page
 
@@ -76,7 +76,7 @@ You can add, remove, rename, and reorder links in your main navigation menu. For
 
 ### Configure site footer
 
-You can add contact information, logos, links, and other information to your site footer. For instructions, refer to [Configure Site Footer](../look-and-feel/ConfigureFooter.md).
+You can add contact information, logos, links, and other information to your site footer. For instructions, refer to [Configure Site Footer](../configure-site-branding/ConfigureFooter.md).
 
 ## Site operations
 
