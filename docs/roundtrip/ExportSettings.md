@@ -99,10 +99,10 @@ The setting's edit page has a **Field mapping** table with a row for each sectio
 
 On a section's page, each field has an **Export** checkbox and a *Column header label* you can edit to rename the column. Drag rows to reorder the columns. Select "Save field mapping" to save that section and return to the edit page. Select "Update" on the edit page to save the other settings.
 
-![The expanded Digital Heritage field mapping group, listing its fields with Export checkboxes and editable CSV header labels.](../_embeds/export-settings-field-mappings-01.png)
+![The Digital Heritage field mapping page, listing its fields with Export checkboxes and editable column header labels.](../_embeds/export-settings-field-mappings-01.png)
 
 ## Manage saved export settings
 
 Saved settings appear on the export page. Settings you created show **Edit**, **Duplicate**, and **Delete**. Settings shared by others, including the four defaults, show only **Duplicate**, which creates a private copy named "Copy of" the original that you can edit. Users with the *Administer Import Templates* permission can also select "Manage saved export settings" from the export page to see every saved setting, its visibility, and description in one place.
 
-![The Export Settings page, listing the four default settings with their Edit, Duplicate, and Delete actions.](../_embeds/export-settings-collection-01.png)
+![The Export Settings page, showing the four default settings with only Duplicate, and a saved setting with Edit, Duplicate, and Delete.](../_embeds/export-settings-collection-01.png)
