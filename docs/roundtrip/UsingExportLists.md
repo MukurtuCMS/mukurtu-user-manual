@@ -56,7 +56,7 @@ You'll land on an Add to Export List page listing your selected items, where you
     Depending on your selection, you may see these checkboxes, which apply to the whole selection:
 
     - "Also include [number] child items from collections and word lists in this selection"
-    - "Include all items in sub-collections in this selection", shown once you check the first one
+    - "Include all items in sub-collections in this selection ([number] additional items)", shown once you check the first one
     - "Include all accessible community records for original records in this selection"
     - "Include original records for any community records in this selection"
     - "Include all accessible pages for multipage items in this selection"
