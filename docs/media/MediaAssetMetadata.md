@@ -75,6 +75,7 @@ Media assets are the core element of digital heritage items and other content. T
 - A thumbnail image associated with the media asset. 
 - These are automatically generated for audio, video, and URL-linked assets. 
 - This is a required field for External Embeds.
+- For 3D models, you can capture a thumbnail from the model's preview. If there's no thumbnail, the site's default 3D model thumbnail is used.
 - Thumbnail images require an alternative text description for accessibility. 
     
     !!!tip
@@ -86,6 +87,7 @@ Media assets are the core element of digital heritage items and other content. T
 
 Locally hosted file types:
 
+- 3D model - A locally hosted 3D model file in GLB, PLY, or STL format.
 - Audio file - A locally hosted audio file. 
 - Document - A locally hosted document. Documents encompasses many different file types, and can include text based documents, spreadsheets, presentations, compression files, and graphics. 
 - Image - A locally hosted image file.

@@ -11,6 +11,7 @@ tags:
 
 Mukurtu supports the following media types:
 
+- [3D models](./ByTypeMediaUpload/ThreeDModel.md)
 - [Audio files](./ByTypeMediaUpload/Audio.md)
 - [Document files](./ByTypeMediaUpload/Document.md)
 - [Embedded code, such as iframe embeds](./ByTypeMediaUpload/ExternalEmbed.md)
@@ -45,7 +46,7 @@ To start adding media:
 To add media:
 
 - To add a single media asset from the **Add media item** menu, select the media type on the left. 
-- To upload audio, document, image, or video files, select the "Choose File" or "Browse" button, then select one or more files. 
+- To upload audio, document, image, video, or 3D model files, select the "Choose File" or "Browse" button, then select one or more files. 
 
 !!! tip
 	Depending on your browser, the text of the button may vary.
@@ -65,7 +66,7 @@ Mukurtu 4 has the option to bulk add media assets. To add more than one media as
 	
 ![Screenshot of the add media item page](../_embeds/singlevsbulkmedia.png)
 
-- To bulk upload audio, document, image, or video files, select the "Choose File" or "Browse" button, then select one or more files. Select "Continue to metadata" to input your media asset metadata.
+- To bulk upload audio, document, image, video, or 3D model files, select the "Choose File" or "Browse" button, then select one or more files. Select "Continue to metadata" to input your media asset metadata.
 
 	![Screenshot of the bulk upload images page](../_embeds/bulkadd1.png)
 

@@ -9,6 +9,14 @@ tags:
 !!! roles "User roles"
     Protocol steward, contributor, community record steward, curator, language steward, language contributor 
 
+## 3D Models
+
+Supported 3D model file types:
+
+- GLB
+- PLY
+- STL
+
 ## Audio Files 
 
 Supported audio file types: 

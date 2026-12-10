@@ -137,6 +137,7 @@ nav:
     - media/index.md 
     - media/CreateMediaAssets.md 
     - Upload Media Assets:
+      - media/ByTypeMediaUpload/ThreeDModel.md
       - media/ByTypeMediaUpload/Audio.md
       - media/ByTypeMediaUpload/Document.md
       - media/ByTypeMediaUpload/ExternalEmbed.md
