@@ -34,7 +34,7 @@ Either way, you'll land on the same export page. From here:
 
 4. Select "Start Export".
 
-    ![The export page with a list selected under Export list, a saved export setting selected under Export Settings, and the Start Export button.](../_embeds/exporting-content-run-export-01.png)
+    ![The export page with a list selected under Export list, an export setting selected under Export Settings, and the Start Export button.](../_embeds/exporting-content-run-export-01.png)
 
 5. Wait for the export to finish.
 

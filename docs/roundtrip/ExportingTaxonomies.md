@@ -25,7 +25,7 @@ You'll land on the same export page used for [on the fly](ExportingContent.md#ru
 
 The export includes every term you have access to in the selected vocabularies, in tree order: each parent term comes before the terms nested under it, so you can import the file again as is.
 
-![The export page showing "Exporting 1 selected item" for the selected vocabulary, with a saved CSV export setting selected and the Start Export button.](../_embeds/exporting-taxonomies-adhoc-01.png)
+![The export page showing "Exporting 1 selected item" for the selected vocabulary, with an export setting selected and the Start Export button.](../_embeds/exporting-taxonomies-adhoc-01.png)
 
 ## Field mappings for taxonomy terms
 

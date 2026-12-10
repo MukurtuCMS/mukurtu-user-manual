@@ -18,7 +18,7 @@ When configuring your import, select **Taxonomy term** as the import type. Under
 !!! tip
     The [CSV Templates](CSVTemplates.md) reference page groups vocabularies into just **Category** and **Other Taxonomies**, since most vocabularies share the same fields. That grouping only avoids listing the same fields many times. When you configure an actual import, select your real vocabulary from the full list.
 
-![The import configuration page with Taxonomy term selected as Type and Category selected as Sub-type, with Name and Description mapped.](../_embeds/importing-taxonomy-configure-01.png)
+![The import configuration page with Taxonomy term selected as Type and Category selected as Sub-type.](../_embeds/importing-taxonomy-configure-01.png)
 
 ## Fields
 
