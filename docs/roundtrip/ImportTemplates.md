@@ -87,8 +87,8 @@ For each column name you wish to map, open the corresponding menu and select the
 ### File settings
 When your mapping is complete, scroll down to file settings and make sure that the default settings reflect your spreadsheet. The default settings are likely fine, but if you know your sheet is formatted differently, make any necessary changes to ensure your spreadsheet is read correctly.
 
-For example, if you are using "||" as a multi-value delimeter, replace  
-";" with "||" in the *multi-value delimeter* field.
+For example, if you are using "||" as a multi-value delimiter, replace  
+";" with "||" in the *multi-value delimiter* field.
 
 ![The default file settings](../_embeds/import-content-11.png)
 

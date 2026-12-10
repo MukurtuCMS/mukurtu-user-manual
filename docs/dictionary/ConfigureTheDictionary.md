@@ -64,7 +64,7 @@ From the dashboard, select **Dictionary glossary order**
 
 ![The dashboard with dictionary glossary order link indicated](../_embeds/language-add-06.png)
 
-You will see a list of glossary entries. Glossary entries indicate the first character of a dictionary word and are either autopopulated based on the first chracter of the word or customized in the glossary entry field in the dictionary word form. You will only see glossary entries for existing dictionary words. 
+You will see a list of glossary entries. Glossary entries indicate the first character of a dictionary word and are either auto-populated based on the first character of the word or customized in the glossary entry field in the dictionary word form. You will only see glossary entries for existing dictionary words. 
 
 !!! Tip
     For more on the glossary entry field, see [Create a Dictionary Word](../dictionary/CreateDictionaryWord.md#glossary-entry)
@@ -98,7 +98,7 @@ Languages can be added to the language taxonomy list by using the language field
 
 This can lead to confusion, especially if there are different names or spellings for the same language. To mitigate this, you can select the exact language terms you would like to use when creating dictionary words.
 
-From the dashboard, scroll down to Content Settings. Select **Dictionary language settings**. You will see a list of languages available for use in the dictonary.
+From the dashboard, scroll down to Content Settings. Select **Dictionary language settings**. You will see a list of languages available for use in the dictionary.
 
 ![The dashboard with dictionary language settings indicated.](../_embeds/language-add-11.png)
 

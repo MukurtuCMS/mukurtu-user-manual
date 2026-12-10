@@ -11,7 +11,7 @@ tags:
 
 ## Overview
 
-To import media assets, users will use both upload fields on the import page. The **Metadata Files** field is for metadata spreadsheets (.csv, .xlsx, or .ods) and is where users provide their media asset metadata. The **Media/Binary Files** field where useres upload the associated media or binary files.  
+To import media assets, users will use both upload fields on the import page. The **Metadata Files** field is for metadata spreadsheets (.csv, .xlsx, or .ods) and is where users provide their media asset metadata. The **Media/Binary Files** field where users upload the associated media or binary files.  
 
 !!! Requirement
     To upload media, you must upload an accompanying media asset metadata sheet. 

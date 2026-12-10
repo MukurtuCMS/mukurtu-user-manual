@@ -41,7 +41,7 @@ Enable this setting to require email verification when a visitor creates an acco
 
 ### Visitor password entry
 
-This setting determines whether vistor password entry is required, optional, or disabled. 
+This setting determines whether visitor password entry is required, optional, or disabled. 
 
 Select one of:
 

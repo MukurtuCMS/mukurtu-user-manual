@@ -8,7 +8,7 @@ tags:
 !!! Roles "User roles" 
     Administrator, Mukurtu manager
 
-Google Tags can be added to generate metrics about visitors to your site. It's free to sign up and generate tags. You will need a Google Account, and a Google Analytics Acount. 
+Google Tags can be added to generate metrics about visitors to your site. It's free to sign up and generate tags. You will need a Google Account, and a Google Analytics Account. 
 
 See Google's support article, [Set up Analytics for Website or App](https://support.google.com/analytics/answer/9304153?hl=en) for step by step instructions for creating a Google Tag.
 

@@ -25,7 +25,7 @@ You can use the *Media name* field to search for media assets by name, or you ca
 
 - To edit media assets in the media library, select the "Edit" button to the far right of the media asset. 
 
-![Screenshot of the media library with the Edit button hightlighted in a media asset.](../_embeds/medialibrary3.png)
+![Screenshot of the media library with the Edit button highlighted in a media asset.](../_embeds/medialibrary3.png)
 
 - Make your edits in the form and select Save when done.
 
@@ -63,7 +63,7 @@ To delete multiple media assets:
 
 ![Screenshot of the apply to selected items button highlighted.](../_embeds/medialibrary11.png)
 
-- You will recieve a confirmation message asking if you are sure you want to delete the media assets. If you are sure, select "Execute action".
+- You will receive a confirmation message asking if you are sure you want to delete the media assets. If you are sure, select "Execute action".
 
 ![Screenshot of the delete media assets confirmation page.](../_embeds/medialibrary12.png)
 
