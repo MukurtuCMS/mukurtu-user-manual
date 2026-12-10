@@ -31,7 +31,7 @@ Use the **Menu link** menu to reorder your navigation menu, enable or disable me
 
 1. To enable or hide individual menu links, select the checkbox to the right of the menu link.
 
-    ![Screenshot of the menu link section of the main navitaion page with the enable/disable checkbox highlighted.](../_embeds/lookfeel14.png)
+    ![Screenshot of the menu link section of the main navigation page with the enable/disable checkbox highlighted.](../_embeds/lookfeel14.png)
 
 2. Select the "Save" button to save your menu link selections.
 
@@ -72,7 +72,7 @@ You can edit menu links to reflect your site's naming conventions, to link to an
 
 1. Select the "Edit" button to the right of your menu link.
 
-    ![Screenshot of the menu link section of the main navitaion page with the edit button highlighted.](../_embeds/lookfeel15.png)
+    ![Screenshot of the menu link section of the main navigation page with the edit button highlighted.](../_embeds/lookfeel15.png)
 
 2. Enter your *Menu link title*. 
 

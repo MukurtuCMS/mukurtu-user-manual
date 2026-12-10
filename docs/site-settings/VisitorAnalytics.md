@@ -53,7 +53,7 @@ You can set a date, week, month, or year to view, or you can select a specific d
 
 3. Or to specify a date range, select the **Range** option and use the *From* and *To* fields to specify a date range. 
 
-    ![Screenshot of the expanded date menu with the range radio button selected and a date range specifed.](../_embeds/visitors4.png)
+    ![Screenshot of the expanded date menu with the range radio button selected and a date range specified.](../_embeds/visitors4.png)
 
 4. Select the "Apply" button. The date or date range will be applied to all of the Visitor analytics views.
 

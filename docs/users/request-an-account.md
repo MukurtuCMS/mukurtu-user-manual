@@ -9,7 +9,7 @@ tags:
 !!! Roles "User roles" 
     Visitor
 
-As a visitor to a Mukurtu site, you may be allowed to create an account yourself from the log in page. Creating an account may allow you login access right away, or it may require administrative approval. Note that this feature may not be enabled. If this is the case, contact the site adminstrator to request an account.
+As a visitor to a Mukurtu site, you may be allowed to create an account yourself from the log in page. Creating an account may allow you login access right away, or it may require administrative approval. Note that this feature may not be enabled. If this is the case, contact the site administrator to request an account.
 
 1) From the homepage, select "Log in" in the main menu.
 ![The homepage with the log in button highlighted](../_embeds/request-account-01.png)

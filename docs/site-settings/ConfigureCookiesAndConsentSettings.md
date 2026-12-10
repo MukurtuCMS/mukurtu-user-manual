@@ -31,11 +31,11 @@ By default, **Functional**, **Consent Manager** and **Layout Builder notificatio
 The other services are disabled by default and can be enabled or disabled according to user preference: **Soundcloud**, **Vimeo**, **Youtube** and **Other Services**. Settings will be saved for that web browser and remembered for subsequent visits. Users can always adjust these settings.
 
 !!! Tip
-	Note that "Other Services" is a catch-all for [external embeds](../media/ByTypeMediaUpload/ExternalEmbed.md). There is no way to further differentiate originating sites for external embeds so toggling "Other Services" on means the user is consenting to display and share browse data with all sites serving externally embedded content in a Mukurtu site regardless of where it comess from.
+	Note that "Other Services" is a catch-all for [external embeds](../media/ByTypeMediaUpload/ExternalEmbed.md). There is no way to further differentiate originating sites for external embeds so toggling "Other Services" on means the user is consenting to display and share browse data with all sites serving externally embedded content in a Mukurtu site regardless of where it comes from.
 
 By default, services that are toggled "on" indicate consent and will operate normally.
 
-Disabled services that are toggled "off" revokes constent. When the user encounters these services, an overlay will display requesting the user's consent to interact with the service. 
+Disabled services that are toggled "off" revokes consent. When the user encounters these services, an overlay will display requesting the user's consent to interact with the service. 
 
 In the screenshot below, this user has not consented to Youtube videos and must therefore consent to view each Youtube video before it is loaded.
 

@@ -19,4 +19,4 @@ Relevant taxonomies must be enabled before you can create a place record. To str
 
     ![Screenshot of the place record settings location taxonomy field checkbox checked.](../_embeds/ConfigurePlace2.png)
 
-3. Select the "Save configuration" button to enable these taxonomies. You will recieve a status message informing you that the configuration options have been saved. 
+3. Select the "Save configuration" button to enable these taxonomies. You will receive a status message informing you that the configuration options have been saved. 

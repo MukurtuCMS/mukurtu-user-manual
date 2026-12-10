@@ -25,7 +25,7 @@ Digital heritage items generally feature at least one media asset, though they a
 
 ![Screenshot of the media asset and carousel for several ](../_embeds/carousel1.png)
 
-Dictionary words can use multiple audio files to provide users more comprehensive pronounciation examples.  In addition to audio in the main recording and sample sentences fields, dictionary words have an additional media field where supplementary images, video, or other resources can be included. Person records include the same kind of multi-media as DH items to provide photos and recordings of the featured person.
+Dictionary words can use multiple audio files to provide users more comprehensive pronunciation examples.  In addition to audio in the main recording and sample sentences fields, dictionary words have an additional media field where supplementary images, video, or other resources can be included. Person records include the same kind of multi-media as DH items to provide photos and recordings of the featured person.
 
 ![Screenshot of a dictionary word with a recording](../_embeds/dictionary1.png)
 

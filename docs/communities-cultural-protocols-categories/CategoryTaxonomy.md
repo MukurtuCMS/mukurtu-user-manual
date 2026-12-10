@@ -30,7 +30,7 @@ Over time categories may need to be revised, combined, or generally cleaned up. 
 Unnecessary or unwanted categories can be merged into other categories, so that digital heritage items are reassigned from one category to the new category. Reasons to merge categories may include:
 
    - Categories that were mistakenly added through duplicate or near-duplicate terms can be merged into the correct category.
-   - Categories that were useful may need to be removed due to site restructing or digital heritage item review. 
+   - Categories that were useful may need to be removed due to site restructuring or digital heritage item review. 
 
 Follow the instructions to merge your categories. 
 

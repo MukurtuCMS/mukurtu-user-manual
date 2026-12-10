@@ -34,7 +34,7 @@ The **Manage Members** page displays a table that lists all of the community mem
 
 2) In the *User* field, add their username. A list of usernames will populate as you type. Select the username you wish to add. If you do not see the username you're looking for, make sure the user has an account on the site.
 
-![New member form with username partially filled out. A username is partially entered. A dropdown menu autopopulates as the username is entered](../_embeds/community-membership-03.png)
+![New member form with username partially filled out. A username is partially entered. A dropdown menu auto-populates as the username is entered](../_embeds/community-membership-03.png)
 
 3) Assign their community role(s). 
 
@@ -111,7 +111,7 @@ You can manage multiple members by using the action menu. Use this menu to:
 
     ![Role selection form with community affiliate role checked.](../_embeds/community-membership-29.png)
 
-3. The manage members page will reload with a sucess message. User roles for each selected member will be updated.
+3. The manage members page will reload with a success message. User roles for each selected member will be updated.
 
     ![Manage members page with updates highlighted and a success message displayed](../_embeds/community-membership-30.png)
 
@@ -122,7 +122,7 @@ You can manage multiple members by using the action menu. Use this menu to:
 
 1. Complete steps 1-3.
 
-    ![Manage members page with action item "block the selected membersihps" highlighted](../_embeds/community-membership-21.png)
+    ![Manage members page with action item "block the selected memberships" highlighted](../_embeds/community-membership-21.png)
 
 2. The manage members page will reload with a success message. The selected users will be blocked.
 

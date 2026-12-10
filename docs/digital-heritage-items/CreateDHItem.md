@@ -153,11 +153,11 @@ Use the *Name of the Elder or Knowledge Keeper* field to enter the individual's 
 
 #### Nation or Community
 
-Enter the name of their *Nation or Community*. Including the Knowledge Keeper's Nation or community foregrounds the importance of relationships when it comes to Indigenous knowledges and recognizes which nations hold which teachings. 
+Enter the name of their *Nation or Community*. Including the Knowledge Keeper's Nation or community foregrounds the importance of relationships when it comes to Indigenous knowledge and recognizes which nations hold which teachings. 
 
 #### Treaty territory
 
-Enter the name of the *Treaty terrority*. Only used if applicable and indicated by the Knowledge Keeper.
+Enter the name of the *Treaty territory*. Only used if applicable and indicated by the Knowledge Keeper.
 
 #### City or community they live in
 

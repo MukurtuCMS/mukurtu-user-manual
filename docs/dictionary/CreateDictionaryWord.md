@@ -11,7 +11,7 @@ tags:
 This article will walk you through creating a dictionary word and using word entries.
 
 !!! Requirement
-    Before you can create a dictionary word, you must first configure the dictionary. See [Configure the Dictonary](../dictionary/ConfigureTheDictionary.md)
+    Before you can create a dictionary word, you must first configure the dictionary. See [Configure the dictionary](../dictionary/ConfigureTheDictionary.md)
 
 To create a dictionary word, as a protocol steward, language steward, or language contributor, from the Create Content menu, select **Dictionary word**.
 
@@ -34,7 +34,7 @@ Use the toggle to assign at least one cultural protocol to your dictionary word.
 - This is a required field.
 
 !!! Tip
-    Protocols determine a user or visitorʻs appropriate level of access to the dictionary word. For more on cultural protocols, see [Understanding Communities and Cultural Protocols](../communities-cultural-protocols-categories/index.md).
+    Protocols determine a user or visitor's appropriate level of access to the dictionary word. For more on cultural protocols, see [Understanding Communities and Cultural Protocols](../communities-cultural-protocols-categories/index.md).
 
 
 ### Sharing Setting
@@ -129,7 +129,7 @@ Include as many word types as needed. Select existing word types or add new ones
 
 Add a pronunciation guide. This field can accommodate the notation system used by speakers and teachers of the language. It can also support rich text and embedding media assets.
 
-![Pronunciation field with pronunciation spelled out phoenetically](../_embeds/dictionary-word-08.png) 
+![Pronunciation field with pronunciation spelled out phonetically](../_embeds/dictionary-word-08.png) 
 
 ### Source
 
@@ -152,7 +152,7 @@ Include as many contributors as needed. Select existing contributors or add new 
 
 Word entries are multiple entries that appear under one term. This allows you to capture additional meanings, conjugations, gendered or plural forms, etc. The metadata for a word entry is the same metadata in the Mukurtu Essentials tab, with the exception of cultural protocols, sharing setting, language, and glossary entry since those apply to the dictionary word as a whole. Please refer to [Mukurtu Essentials](CreateDictionaryWord.md#mukurtu-essentials).
 
-You can add an unlimited amount of word entries by selecting **Add Word Entries** at the bottom of the word entry tab. Word entries can be collapsed to view all word entries at once. Drag and drop or selet the left-hand arrows to reorder.
+You can add an unlimited amount of word entries by selecting **Add Word Entries** at the bottom of the word entry tab. Word entries can be collapsed to view all word entries at once. Drag and drop or select the left-hand arrows to reorder.
 
 
 ## Additional Fields

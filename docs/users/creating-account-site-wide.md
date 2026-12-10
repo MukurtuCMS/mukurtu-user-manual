@@ -34,7 +34,7 @@ Method 3: Append `/admin/people/create` to your URL in your browser's address ba
 
 Once the form is open, fill out the form.
 
-1. Add the userʻs email address. 
+1. Add the user's email address. 
 
 2. Add a username for the user.
 
@@ -79,7 +79,7 @@ Once the form is open, fill out the form.
     ![The available communities and protocols with checkboxes for each role](../_embeds/add-user-account-62.png)
 
 
-9. If your site is multilingual, you can select the site language for the user. Email notifications will be sent in this language, as will the userʻs profile information.
+9. If your site is multilingual, you can select the site language for the user. Email notifications will be sent in this language, as will the user's profile information.
 
 10. Select "Create new account" to create the user account. The form will reload and a success message will be displayed.
 
