@@ -22,7 +22,7 @@ Every importable type ships with a default template that maps every available fi
 
 **The default templates are comprehensive and likely cover most use cases.** 
 
-Anyone who can access Roundtrip import tools can select and use a default template. Only Administrators can edit or delete the shipped default directly. Otherwise, customizing a default template creates a new template of your own rather than changing the original.
+Anyone who can access Roundtrip import tools can select and use a default template. Users with the *Administer Import Templates* permission, such as Mukurtu managers and Roundtrip managers, can edit or delete any template, including the defaults. Other users who customize a default template save their changes as a new template of their own.
 
 ## Managing templates in advance
 
@@ -33,7 +33,7 @@ To create or edit templates before you have a file ready to import, go to your *
 Select "Add Import Template" to create a new one from scratch.
 
 1. Enter a **Label** and, optionally, a **Description**.
-2. Under **Type**, choose the general category (content, media, community, cultural protocol, taxonomy term, compound type/paragraph, or user account, depending on your permissions), then choose a **Sub-type** if applicable.
+2. Under **Type**, choose the general category (content, media, community, multipage item, cultural protocol, compound type/paragraph, taxonomy term, or user account, depending on your permissions), then choose a **Sub-type** if applicable.
 3. Since there's no uploaded file to read column headers from, type the source column names you expect to use directly into the **Column Name** fields, and select the matching Mukurtu field for each in **Target Field**. Select "Add mapping" to add more rows.
    - Refer to the metadata field documentation for the type you are importing to ensure you cover the required fields.
 4. Set an **Identifier Column** if your spreadsheet won't include an ID, UUID, or unique label/name column to identify rows.
@@ -46,9 +46,9 @@ This is useful for building a mapping ahead of time or for standardizing one for
 
 ## Configuring a template while running an import
 
-While uploading a spreadsheet during an active import, the file configuration page lists each spreadsheet you've uploaded. The custom configuration dropdown menu lists any templates whose mappings match your spreadsheet's columns, including default and custom templates. If one of those templates is close but not completely correct for the current import, you may want to select a relevant template and edit it on the fly here. You can also create a whole new import template here.
+While uploading a spreadsheet during an active import, the file configuration page lists each spreadsheet you've uploaded. The custom configuration dropdown menu lists **Custom Settings** first, then any default or custom templates that share at least one column name with your spreadsheet, for types you have permission to import. If one of those templates is close but not completely correct for the current import, you may want to select a relevant template and edit it on the fly here. You can also create a whole new import template here.
 
-Either way, you can customize your settings by selecting "Customize settings."
+Either way, you can customize your settings by selecting "Customize Settings."
 
 If you uploaded multiple spreadsheets, each spreadsheet will need to be configured individually following the steps below.
 
@@ -71,7 +71,7 @@ Column names that match Mukurtu's metadata schema will map automatically (title 
 
 ![Column names match Mukurtu's metadata schema and are automatically mapped](../_embeds/import-content-06.png)
 
-Column names that Mukurtu does not recognize will be labeled "Ignore - Do not Import." 
+Column names that Mukurtu does not recognize will be labeled "Ignore - Do not import." 
 
 ![Column names that do not match Mukurtu's metadata schema. "Ignore - Do not Import." is auto-selected in the target fields column](../_embeds/import-content-07.png)
 
@@ -95,9 +95,9 @@ For example, if you are using "||" as a multi-value delimiter, replace
 ### Saving a template
 If you will be uploading other sheets that match these settings, you can save this as a template for future uploads and these configuration steps won't have to be repeated.
 
-To save a template, toggle the "Save this import configuration as a template for future imports" on and give your template a descriptive title. When you are done, select "Save." You will be returned to the file configuration page. 
+To save a template, check "Save this import configuration as a template for future imports" and enter a descriptive *Title*. When you are done, select "Save." You will be returned to the file configuration page. 
 
 ![Saving a template by setting the toggle to green and adding a template name](../_embeds/import-content-10.png)
 
 !!! tip
-    If you started from an existing template you have permission to edit, the toggle instead reads "Save the changes to this existing template." Leaving it on will overwrite that template with your changes rather than creating a new one. If you'd rather keep the original template and save your changes separately, give your new version a different label before saving.
+    If you started from a template you have permission to edit, including a default template, the checkbox instead reads "Save the changes to this existing template." Checking it overwrites that template with your changes, even if you change the *Title*, and makes you its author. To keep the original template, either leave the checkbox unchecked, so your changes apply to this import only, or, on the file configuration page, select **Custom Settings** in the dropdown before selecting "Customize Settings." This copies the template's mapping into a new, unnamed configuration that you can save as a new template.

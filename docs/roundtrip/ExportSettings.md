@@ -8,7 +8,7 @@ tags:
 !!! roles "User roles"
     Administrator, Mukurtu manager, Roundtrip manager
 
-An export setting is a saved, reusable configuration that controls exactly which fields are included in an export and how the resulting file is formatted. You can save several settings for different purposes, for example one for updating your own site and another for sharing a limited set of fields with an outside institution.
+An export setting is a saved, reusable configuration that controls which fields are included in an export and how their values are written. You choose the file type (CSV, Excel, or OpenDocument) on the export page each time you export. You can save several settings for different purposes, for example one for updating your own site and another for sharing a limited set of fields with an outside institution.
 
 ## Default export settings
 
@@ -48,30 +48,30 @@ From your **Dashboard**, under **Roundtrip**, select **Export Settings**, then s
 
 ### Configuration
 
-These settings control how references to other content are written in exported cells (for example, a taxonomy term or related content field). They don't affect the exported item's own ID or UUID columns, which are controlled per content type in *Field mappings* below.
+These settings control how references to other content are written in exported cells (for example, a taxonomy term or related content field). They don't affect the exported item's own ID or UUID columns, which are set in [Field mappings](#field-mappings) below.
 
 - **Select the identifier format to export**: export the **ID** (suitable for importing back into the same site) or the **UUID** (preferable when sharing data with other sites).
 - **Referenced content**, **Media**, **Taxonomy Terms**, **Users**, **Paragraphs**, and **Multipage Items** each control how that kind of reference is written to its cell. 
 - **Referenced content**, **Media**, and **Paragraphs** share the same three depth options:
-    - **Export the identifier only**: only the ID or UUID is written to the cell. The referenced item itself is not included in the export.
-    - **Export the identifier and include one level of referenced items**: the ID or UUID is written to the cell, and the referenced item is also exported. References within that item are not followed further.
-    - **Export the identifier and include referenced items recursively**: the ID or UUID is written to the cell, and the referenced item is also exported, following its own references in turn.
+    - **Export the identifier**: only the ID or UUID is written to the cell. The referenced item itself is not included in the export.
+    - **Export the identifier and include one level of referenced** items: the ID or UUID is written to the cell, and the referenced item is also exported. References within that item are not followed further.
+    - **Export the identifier and include referenced** items **recursively**: the ID or UUID is written to the cell, and the referenced item is also exported, following its own references in turn.
 
-    **Taxonomy Terms** offer those same three depth options, plus a fourth: exporting the term's **label** instead of its identifier, useful when sharing data across sites where IDs may differ. 
-    
-    **Users** only offer two choices, with no depth option: the identifier, or the **username**. 
-    
-    **Multipage Items** also only offer two choices: the identifier, or the identifier with the referenced item included as a separate row (there's no recursive option, since multipage items don't reference each other).
+    **Taxonomy Terms** offer those same three depth options, plus **Export the term label**, which writes the term's label instead of its identifier. This is useful when sharing data across sites where IDs may differ.
+
+    **Users** only offer two choices, with no depth option: the identifier, or **Export the username**.
+
+    **Multipage Items** also only offer two choices: the identifier, or **Export the identifier and include the referenced multipage item**, which also exports the multipage item as a separate row. There's no recursive option, since multipage items don't reference each other.
 
 ![The Configuration section, showing the identifier format and reference-depth options.](../_embeds/export-settings-configuration-01.png)
 
 !!! warning
     Following references recursively can produce very large exports. Use it with caution.
 
-- **Media asset packaging**: controls how binary files (audio, video, documents, images, and thumbnails) are included when media entities are exported. Only applies when **Media** above is set to include the referenced media.
-    - **Export the identifier only (no binary files)**: suitable when the files already exist on the destination site.
-    - **Package the binary files and export the relative path**: bundles all binary files into the export archive. Use this when moving content to another site or making a portable backup.
-    - **Package the binary files and export the referenced file entity**: bundles all binary files and also exports each file entity as a structured row. Use this for full round-trip imports where file metadata must also be imported.
+- **Media asset packaging**: controls how files (audio, video, documents, images, and thumbnails) are included. It applies to every file and image field on every exported item, including media exported on its own, collection images, and community banners, whatever the **Media** setting above.
+    - **Export the identifier only (no binary files)**: the cell holds the file's ID or UUID. Suitable when the files already exist on the destination site.
+    - **Package the binary files and export the relative path**: each file is added to the export ZIP in a `files` folder (`thumbnails` for thumbnail fields), and the cell holds the file's name. Use this when moving content to another site or making a portable backup.
+    - **Package the binary files and export the referenced file entity**: files are packaged the same way, each file's details are also exported as their own row, and the cell holds the file's numeric ID. Use this for full round-trip imports where file metadata must also be imported.
 
 ![The Media reference-depth options and the three Media asset packaging options.](../_embeds/export-settings-configuration-02.png)
 
@@ -84,25 +84,25 @@ These settings control how references to other content are written in exported c
 - **Local Contexts delimiter**: separates parts of an exported Local Contexts label or notice value. Defaults to `>`.
 - **Default text format**: the text format exported content is written in. Set the matching import template to the same value.
 
+The field delimiter, enclosure, and escape character only apply to CSV exports. The multi-value and Local Contexts delimiters apply to every format.
+
 ![The File Format Settings section, showing the field delimiter, enclosure, escape character, and other formatting fields.](../_embeds/export-settings-csv-format-01.png)
 
 ### Field mappings
 
-Fields are grouped by content and media type (Digital Heritage, Dictionary Word, Person, Place, Collection, Word List, Media, Users, Taxonomy Terms, and others). Open a group to see its fields, each with:
+A new setting starts with every field included. When you create a setting, select "Save and map fields" to save it and choose its fields.
 
-- An **Export** checkbox to include or exclude that field.
-- Its **header label**, which you can edit to rename the column in the exported file.
+The setting's edit page has a **Field mapping** table with a row for each section and an "Edit [section] field mapping" link. Sections cover Digital Heritage, Dictionary Word, Person, Place, Collection, and Word List, with their related paragraphs, then one section for each other type, such as **Media: Image** or **Taxonomy term: Category**.
 
-You can drag-and-drop the field order to reorder columns.
+!!! tip
+    Save any changes to the settings above before you edit a section.
 
-Only fields with **Export** checked are included in the CSV for that content or media type.
+On a section's page, each field has an **Export** checkbox and a *Column header label* you can edit to rename the column. Drag rows to reorder the columns. Select "Save field mapping" to save that section and return to the edit page. Select "Update" on the edit page to save the other settings.
 
-![The expanded Digital Heritage field mapping group, listing its fields with Export checkboxes and editable CSV header labels.](../_embeds/export-settings-field-mappings-01.png)
-
-Select "Save" when done.
+![The Digital Heritage field mapping page, listing its fields with Export checkboxes and editable column header labels.](../_embeds/export-settings-field-mappings-01.png)
 
 ## Manage saved export settings
 
-Every saved setting appears directly on the export page, each with **Edit**, **Duplicate**, and **Delete** actions. Users with the *Administer Import Templates* permission can also select "Manage saved  export settings" from the export page to see every saved setting, its visibility, and description in one place.
+Saved settings appear on the export page. Settings you created show **Edit**, **Duplicate**, and **Delete**. Settings shared by others, including the four defaults, show only **Duplicate**, which creates a private copy named "Copy of" the original that you can edit. Users with the *Administer Import Templates* permission can also select "Manage saved export settings" from the export page to see every saved setting, its visibility, and description in one place.
 
-![The Export Settings page, listing the four default settings with their Edit, Duplicate, and Delete actions.](../_embeds/export-settings-collection-01.png)
+![The Export Settings page, showing the four default settings with only Duplicate, and a saved setting with Edit, Duplicate, and Delete.](../_embeds/export-settings-collection-01.png)
