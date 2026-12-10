@@ -11,7 +11,7 @@ tags:
 This article will walk you through creating a dictionary word and using word entries.
 
 !!! Requirement
-    Before you can create a dictionary word, you must first configure the dictionary. See [Configure the dictionary](../dictionary/ConfigureTheDictionary.md)
+    Before you can create a dictionary word, you must first configure the dictionary. See [Configure the Dictionary](../dictionary/ConfigureTheDictionary.md)
 
 To create a dictionary word, as a protocol steward, language steward, or language contributor, from the Create Content menu, select **Dictionary word**.
 
