@@ -31,7 +31,7 @@ tags:
 
     ![Screenshot of the horizontal divider block.](../_embeds/block21.png)
 
-- Image with Description: This block features a half-page, right jusitified welcome banner in our classic Red and Bone color palette. For more information on configuring featured content blocks, refer to [Configure Image with Description Block](#configure-image-with-description-and-vertical-image-with-description-blocks).
+- Image with Description: This block features a half-page, right justified welcome banner in our classic Red and Bone color palette. For more information on configuring featured content blocks, refer to [Configure Image with Description Block](#configure-image-with-description-and-vertical-image-with-description-blocks).
 
     ![Screenshot of the image with description banner.](../_embeds/block1.png)
 

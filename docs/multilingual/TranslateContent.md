@@ -10,7 +10,7 @@ tags:
 
 Once the Mukurtu Multilingual module is installed and a language is added see [Enable Multilingual Module](../multilingual/EnableMultilingualModule.md), site content can be translated.
 
-If a user can create or edit a piece of content, they can also translate it - additional roles or permissions are not required. Users can check the status of their content translation using the **Tranlsation Status** page.
+If a user can create or edit a piece of content, they can also translate it - additional roles or permissions are not required. Users can check the status of their content translation using the **Translation Status** page.
 
 Content translation functions the same way for all content types. 
 
@@ -48,7 +48,7 @@ Because translating content can be labor intensive, we have included a **Transla
 
     ![Screenshot of the dashboard featuring the multilingual section with the translation status link highlighted.](../_embeds/status1.png)
 
-2. Content is annotated as **Translated**, **Partly translated**, or **Not translated**, depending on how much of the content has been translated. There is also a **Fields** column so that users can easily see how many fields still require tranlsation. 
+2. Content is annotated as **Translated**, **Partly translated**, or **Not translated**, depending on how much of the content has been translated. There is also a **Fields** column so that users can easily see how many fields still require translation. 
 
    ![Screenshot of the translation status page with the translated, partly translated, and not translated annotations highlighted.](../_embeds/status2.png)
 

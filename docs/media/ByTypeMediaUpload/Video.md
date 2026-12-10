@@ -28,7 +28,7 @@ tags:
         Mukurtu does not generate .vtt files, nor can they be made within Mukurtu. They must be prepared separately and uploaded to Mukurtu.
 
     - Select the .vtt file from your file explorer.
-    - Select the **language** used in the .vtt file. If there are no languages avaiable, you will need to [add a language](../../dictionary/ConfigureTheDictionary.md#add-a-language), making sure to include the language code. 
+    - Select the **language** used in the .vtt file. If there are no languages available, you will need to [add a language](../../dictionary/ConfigureTheDictionary.md#add-a-language), making sure to include the language code. 
     - Select the **type** - captions or subtitles. Captions include dialogue and other sounds, and are typically used for viewers who are deaf or hard of hearing. Subtitles are typically just dialogue and are usually a translation.
     - You can add additional .vtt files as needed.
     - Select *Remove* to remove .vtt files.

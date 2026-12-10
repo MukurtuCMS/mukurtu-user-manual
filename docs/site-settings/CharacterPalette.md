@@ -44,10 +44,10 @@ On any form where the character palette is available, the character palette will
 
 Select it to open the palette. If you have more than one palette, they will be listed in the language drop-down menu, and you can switch between them. Check the box next to "Keep open" to keep the palette open as you navigate the site. Otherwise it will close every time focus leaves the palette. 
 
-![The open character palette with language dropdown and Keep open chcecked.](../_embeds/character-palette-04.png)
+![The open character palette with language dropdown and Keep open checked.](../_embeds/character-palette-04.png)
 
 To enter characters from the character palette, simply select the character you need and it will be entered into the field in focus. 
 You can use your keyboard and the character palette interchangeably.
 
 !!! Tip
-    Use ctrl+shift+space to jump from the field to the character palette. Use tab and shift+tab to navitage the palette, and "enter" to select a character. Ctrl+shift+space returns the cursor to the field.
+    Use ctrl+shift+space to jump from the field to the character palette. Use tab and shift+tab to navigate the palette, and "enter" to select a character. Ctrl+shift+space returns the cursor to the field.

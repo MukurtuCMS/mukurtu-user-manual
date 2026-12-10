@@ -19,6 +19,6 @@ Relevant taxonomies must be enabled before you can create a person record. To st
 
     ![Screenshot of the person record settings link showing the contributor, creator, and people taxonomy fields checkboxes checked.](../_embeds/peopletaxonomy1.png)
 
-3. Select the "Save configuration" button to enable these taxonomies. You will recieve a status message informing you that the configuration options have been saved. 
+3. Select the "Save configuration" button to enable these taxonomies. You will receive a status message informing you that the configuration options have been saved. 
 
     ![Screenshot of the status message showing that the configuration options were saved](../_embeds/peopletaxonomy2.png)

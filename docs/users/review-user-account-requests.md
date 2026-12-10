@@ -15,7 +15,7 @@ When you receive an account request in your email inbox, select the link include
 ## Approve an account request
 To approve the account, set the status from "Blocked" to "Active" and select "Save". 
 
-![The user's edit page with the status field highlighted. The account is currently bocked. Select Active to approve the account request](../_embeds/review-account-01.png)
+![The user's edit page with the status field highlighted. The account is currently blocked. Select Active to approve the account request](../_embeds/review-account-01.png)
 
 You will be returned to the people page and a success message will be displayed. 
 
@@ -36,5 +36,5 @@ Select either "Delete the account and make its content belong to the Anonymous u
 
 ![The cancellation methods page with "delete the account and make its content belong to the anonymous user," and "delete the account and its content" highlighted](../_embeds/review-account-04.png)
 
-The people page will load wtih a success message. The user's account will be deleted.
+The people page will load with a success message. The user's account will be deleted.
 ![The people page with a success message displayed. The user account is deleted.](../_embeds/review-account-05.png)

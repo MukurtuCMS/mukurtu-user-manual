@@ -46,7 +46,7 @@ Content filters include:
 
 - **Content ID**: Each content item is automatically assigned a unique ID number at creation. It can be found in the URL when editing an existing item.
 
-    ![The URL of an existing item shwoing the content ID](../_embeds/manage-content-03.png)
+    ![The URL of an existing item showing the content ID](../_embeds/manage-content-03.png)
 
 - **Content type**: Filter by digital heritage item, dictionary words, place records, person records, word lists and collections.
 
@@ -106,10 +106,10 @@ Options for managing content individually appear in the actions menu on the far 
 This action opens the content's edit page. Make any desired edits and select **Save**. The updated content page will load.
 
 #### Save as draft
-This action moves the content to a draft state. It is not publically available, and can be edited and re-published. 
+This action moves the content to a draft state. It is not publicly available, and can be edited and re-published. 
 
 #### Publish
-This action moves the content to a published state. It is now publically available, and can be viewed by anyone with permission. 
+This action moves the content to a published state. It is now publicly available, and can be viewed by anyone with permission. 
 
 #### Archive
 This action moves the content to an archived state. It is inaccessible to all users and visitors including the content author. Only Mukurtu managers or administrators can remove the archive state and restore the item to a draft state, where it can be edited and published again.
@@ -122,7 +122,7 @@ This action walks you through the export settings to export metadata, or metadat
 
 1. Select "Export" from the action menu
 
-2. Select the desired export settings See [Export Settings]ADD LINK
+2. Select the desired export settings See [Export Settings](../roundtrip/ExportSettings.md)
 
 3. Select "Start export"
 

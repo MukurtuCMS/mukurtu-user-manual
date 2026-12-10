@@ -16,7 +16,7 @@ This article covers two other methods for creating a cultural protocol: from the
 
 1. As a community manager, from the Mukurtu Dashboard, select **Add a cultural protocol**
 
-     ![A screeshot of the Mukurtu dashboard with the Add a cultural protocol link highlighted](../_embeds/create-protocol-01.png) 
+     ![A screenshot of the Mukurtu dashboard with the Add a cultural protocol link highlighted](../_embeds/create-protocol-01.png) 
 
 2. Name your protocol. It's helpful to name the community associated with this protocol and indicate type of access provided. For example, public collections at the Washington State University Library Manuscripts, Archives and Special Collections (WSU-MASC) might use the protocol, WSU-MASC Public.
 
@@ -42,7 +42,7 @@ This article covers two other methods for creating a cultural protocol: from the
 
     ![The add communities modal, with all available communities displayed. Two communities are selected, indicated by a green outline. The add communities button is located at the bottom left.](../_embeds/create-protocol-05.png) 
 
-5. Add an optional description. Descriptions display on the protocol page and may include information about the purpose of the protocol, the type of content under this protocol, and who to contact if you have qustions.
+5. Add an optional description. Descriptions display on the protocol page and may include information about the purpose of the protocol, the type of content under this protocol, and who to contact if you have questions.
 
     ![The description field](../_embeds/create-protocol-06.png)   
 
@@ -54,7 +54,7 @@ This article covers two other methods for creating a cultural protocol: from the
 
     ![The membership display field](../_embeds/create-protocol-07.png)
 
-    At this point you can add community members to the new protocol. Protocol role descriptions are availble and can be expanded as a reference. 
+    At this point you can add community members to the new protocol. Protocol role descriptions are available and can be expanded as a reference. 
 
     ![A list of protocol role descriptions](../_embeds/create-protocol-23.png)
 
@@ -66,7 +66,7 @@ This article covers two other methods for creating a cultural protocol: from the
     - **Curators** can create, edit and delete their own collections and upload media assets. 
     - **Community record stewards** can add community records to content, as well as edit and delete them.
     - **Language contributors** can add, edit and delete their own dictionary words and word lists.
-    - **Language stewards** can add, edit and delete ALL dictonary words and word lists and also add media assets.
+    - **Language stewards** can add, edit and delete ALL dictionary words and word lists and also add media assets.
     - **Protocol stewards** can manage protocol membership, add edit and delete all content and media assets, manage the look and feel of the protocol page, and manage Local Contexts labels and notices.
 
 7. To add new members, use the search bar to search for users. Existing community members will display, and options will narrow as you type. 
@@ -112,7 +112,7 @@ This article covers two other methods for creating a cultural protocol: from the
     !!! Note
         If community page visibility is set to "community only", and that community includes an open protocol, visitors will be able to see the community name, although they won't be able to access the community page itself. Unless that difference in access between the community and protocol pages is something you intentionally want, we recommend setting the community page visibility to "public" if it includes any open protocols.
 
-    ![Screen shot of the create protocol form. At the top is the protocol name field with text box, the sharing settings field with radio buttons next to two options labled strict and open.](../_embeds/create-protocol-14.png)
+    ![Screen shot of the create protocol form. At the top is the protocol name field with text box, the sharing settings field with radio buttons next to two options labeled strict and open.](../_embeds/create-protocol-14.png)
 
 3. By default, the protocol belongs to the community through which the create protocol form was accessed. Additional communities can also be added to create a shared protocol. See [Understanding Shared Protocols](../communities-cultural-protocols-categories/SharedProtocols.md) for more information.
 
@@ -125,7 +125,7 @@ This article covers two other methods for creating a cultural protocol: from the
 
     ![The add communities modal, with all available communities displayed. Two communities are selected, indicated by a green outline. The add communities button is located at the bottom left.](../_embeds/create-protocol-05.png) 
 
-4. Add an optional description. Descriptions display on the protocol page and may include information about the purpose of the protocol, the type of content under this protocol, and who to contact if you have qustions.
+4. Add an optional description. Descriptions display on the protocol page and may include information about the purpose of the protocol, the type of content under this protocol, and who to contact if you have questions.
 
 5. Select the *membership display setting*. Choose from one of: 
 
@@ -147,7 +147,7 @@ This article covers two other methods for creating a cultural protocol: from the
     - **Curators** can create, edit and delete their own collections and upload media assets. 
     - **Community record stewards** can add community records to content, as well as edit and delete them.
     - **Language contributors** can add, edit and delete their own dictionary words and word lists.
-    - **Language stewards** can add, edit and delete ALL dictonary words and word lists and also add media assets.
+    - **Language stewards** can add, edit and delete ALL dictionary words and word lists and also add media assets.
     - **Protocol stewards** can manage protocol membership, add edit and delete all content and media assets, manage the look and feel of the protocol page, and manage Local Contexts labels and notices.
 
     !!!Tip

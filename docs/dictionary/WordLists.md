@@ -19,10 +19,10 @@ From the create content dropdown menu, select **word list**.
 
 ![The homepage with the create content menu open and word list highlighted](../_embeds/word-lists-07.png)
 
-## From the dashbaord
+## From the dashboard
 
 In the content section of the dashboard, select **add word list**.
-![The dashboard showing the content section. The add word list link is lighlighted](../_embeds/word-lists-08.png)
+![The dashboard showing the content section. The add word list link is highlighted](../_embeds/word-lists-08.png)
 
 ## Mukurtu essentials
 
@@ -68,11 +68,11 @@ In the content section of the dashboard, select **add word list**.
 
 7. Use the *Image* field to add a featured image. This image is used on the word list page and in previews across the site, and may be drawn from available content on the site. For instructions on how to add a thumbnail image, refer to the [Upload Media Assets: Images](../media/ByTypeMediaUpload/Image.md) article.
 
-8. Use the *Source* field to refer to the source of the language knowledge. This could include dictionaries, speakers, songs, oral histories, language learning mateirals, or other language sources. 
+8. Use the *Source* field to refer to the source of the language knowledge. This could include dictionaries, speakers, songs, oral histories, language learning materials, or other language sources. 
 
 ## Additional Fields
 
-1. Use the *Keywords* to add any keywords to your word list. Keywords are used to tag word lists to ensure they are discoverable when searching or browsing. They are more flexible and specific than categories. Include as many keywords as needed. As you type, suggestions will populate from existing keywords. If the keyword youʻre looking for doesnʻt exist, hit enter to create a new one. Drag keywords to reorder them. Select the "x" to delete.
+1. Use the *Keywords* to add any keywords to your word list. Keywords are used to tag word lists to ensure they are discoverable when searching or browsing. They are more flexible and specific than categories. Include as many keywords as needed. As you type, suggestions will populate from existing keywords. If the keyword you're looking for doesn't exist, hit enter to create a new one. Drag keywords to reorder them. Select the "x" to delete.
 
 2. Select *Map Points* for your word list. Map points is a detailed, interactive mapping tool that allows placing and drawing multiple locations related to a word list. This field is also used for the browse by map tools. Refer to [Create Map Points](../location-data/CreateMapPoints.md) for detailed instructions on creating map points.
 
@@ -81,7 +81,7 @@ In the content section of the dashboard, select **add word list**.
 
 3. Add a *Location Description* to provide additional context and depth to the location(s) connected to the word list. This is a full HTML field that also supports additional media.
 
-4. Use the *Location* field to provide a taxonomic location term for your word list. This can be a named place, or places, that are closely connected to the word list. Examples include the place names that use words from the word list and the region where the words of the word list originated. Include as many locations as needed. Select exisitng locations or add new ones. Drag to reorder locations. Select the "x" to delete.
+4. Use the *Location* field to provide a taxonomic location term for your word list. This can be a named place, or places, that are closely connected to the word list. Examples include the place names that use words from the word list and the region where the words of the word list originated. Include as many locations as needed. Select existing locations or add new ones. Drag to reorder locations. Select the "x" to delete.
 
 5. Use the **Local Contexts** field to apply Traditional Knowledge labels to your word list. To start a project or for more information refer to [Understanding the Local Contexts Hub](../local-contexts/index.md) or visit [Local Contexts](https://localcontexts.org/).
 

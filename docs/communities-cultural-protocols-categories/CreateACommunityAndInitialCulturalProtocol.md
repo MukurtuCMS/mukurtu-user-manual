@@ -106,10 +106,10 @@ Once you have created a community, you will be directed to create a cultural pro
 4. Select the *membership display* setting. Choose from one of: 
 
     - **Do not display any protocol members** does not display any community members on the community page.
-    - **Only display procotol stewards** displays community managers and not community members on the community page.
+    - **Only display protocol stewards** displays community managers and not community members on the community page.
     - **Display all protocol members** displays all members on the community page.
 
-    ![Screenshot of memberhsip display setting.](../_embeds/create-protocol-21.png)
+    ![Screenshot of membership display setting.](../_embeds/create-protocol-21.png)
 
     At this point, if you have added community members in the previous form, you can add some or all of them to this protocol and assign protocol roles. If you do not have community members yet, or are currently unsure of role assignments, you can skip this step and manage protocol membership later. See [Manage Protocol Members](../communities-cultural-protocols-categories/ManageProtocolMembershipandRoles.md) for instructions.
 
@@ -147,7 +147,7 @@ Once you have created a community, you will be directed to create a cultural pro
     - "Save and create another protocol" generates a fresh form with a confirmation message.
     - "Save" takes you to the manage community page with a confirmation message.
 
-    ![A sreenshot of the top of the protocol form, with two buttons with a red box around them. One button says save and create another protocol. The other button says save.](../_embeds/create-community-12.png)
+    ![A screenshot of the top of the protocol form, with two buttons with a red box around them. One button says save and create another protocol. The other button says save.](../_embeds/create-community-12.png)
 
 This is the manage community page with the confirmation message displayed. From this page you can edit your community, manage membership, manage the look and feel of the page, add cultural protocols, and manage Local Contexts labels and notices. Equivalent pages also exist for protocols, which are accessible in the "Cultural Protocols" section or from the dashboard. They allow for similar management by protocol stewards.
  

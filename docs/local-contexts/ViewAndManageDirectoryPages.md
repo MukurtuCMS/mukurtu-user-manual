@@ -70,7 +70,7 @@ For communities and protocols, the project directory description field is locate
     ![The Local Contexts manage page with the Project Directory Settings tab highlighted](../_embeds/lc-directory-01.png)
 
 4. Add or edit your description and select "Save."
-    ![Screenshot of reloaded manage directory page with sucess message](../_embeds/lc-directory-02.png)
+    ![Screenshot of reloaded manage directory page with success message](../_embeds/lc-directory-02.png)
 
 5. Updates to the description are visible on the directory page.
     ![Screenshot of directory page with updated description](../_embeds/lc-directory-10.png)

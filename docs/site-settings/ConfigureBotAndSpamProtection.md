@@ -89,7 +89,7 @@ The remaining settings allow you to customize text display and widget behavior. 
  - Case sensitive validation: the response has to exactly match the solution. 
  - Case insensitive validation: lowercase/uppercase errors are ignored.
 
-**Persistence** defenes whether challenges should be omitted during the rest of a session once the user successfully responds to a challenge. Select one of:
+**Persistence** defines whether challenges should be omitted during the rest of a session once the user successfully responds to a challenge. Select one of:
 
  - Always add a challenge.
  - Omit challenges in a multi-step/preview workflow once the user successfully responds to a challenge. This is selected by default.
@@ -98,7 +98,7 @@ The remaining settings allow you to customize text display and widget behavior. 
 
 ### Logs
 
-Finally, you can enable statitics. CAPTCHA related counters are recorded at `/admin/reports/status`.
+Finally, you can enable statistics. CAPTCHA related counters are recorded at `/admin/reports/status`.
 
 You can also enable logging for incorrect responses, which are stored at `/admin/reports/dblog`. 
 
@@ -110,7 +110,7 @@ You can also enable logging for incorrect responses, which are stored at `/admin
 
 Generate a key - ALTCHA uses keys to check for bots. This is not the same as an API key. If you've experienced security compromises or change in personnel running the site, you may want to regenerate the key, which can also be done here.
 
-Under **Advanced Settings**, under *Auto Verification* you can turn on auto verification by selecting an event from the dropdown. This means that even if a widget(such as a check box) is visible, users wonʻt have to interact with it. Verification happens automatically when the event youʻve chose takes place. Events include:
+Under **Advanced Settings**, under *Auto Verification* you can turn on auto verification by selecting an event from the dropdown. This means that even if a widget(such as a check box) is visible, users won't have to interact with it. Verification happens automatically when the event you've chose takes place. Events include:
 
  - On page load - this verifies the user when the page loads
  - On form focus - this verifies the user when they start to fill out a form.
@@ -120,7 +120,7 @@ Under **Widget Settings** you can customize the widget by enabling invisible cap
 
 - **Enable invisible captcha** - This does not completely hide the captcha widget, but displays a small floating checkbox challenge. If you have auto verification turned on, the widget will briefly display when your selected even occurs, the box will be checked automatically, disappear, and you can submit your form. 
 
-- **Floating Mode** - Choose where you want the floating widget to sit - above or below the submit button. "Auto" places the wigdget below the submit button.
+- **Floating Mode** - Choose where you want the floating widget to sit - above or below the submit button. "Auto" places the widget below the submit button.
 
 - **Floating offset** - Use this field to move the widget closer or further away from the submit button.
 

@@ -54,7 +54,7 @@ Select the arrows to drag terms up and down to create your desired order and sid
     There is no easy way to return to the order you had before resetting to alphabetical. You will have to manually customize the vocabulary order again so make sure this is what you want to do.
 
 ### Deleting or merging parent terms 
-When a parent term is deleted, a warning says that child terms will move up a step in the heirarchy. When a parent term is merged with another term, the child terms will sit under the merged term. In both cases child terms are preserved. See [Managing Taxonomies](ManagingTaxonomies.md) for more on merging and deleting terms
+When a parent term is deleted, a warning says that child terms will move up a step in the hierarchy. When a parent term is merged with another term, the child terms will sit under the merged term. In both cases child terms are preserved. See [Managing Taxonomies](ManagingTaxonomies.md) for more on merging and deleting terms
 
 ## Nested taxonomy display and behavior
 

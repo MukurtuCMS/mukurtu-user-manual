@@ -128,7 +128,7 @@ This field is plain text and limited to 255 characters.
 
 #### Nation or Community
 
-Including the Knowledge Keeper's Nation or community foregrounds the importance of relationships when it comes to Indigenous knowledges and recognizes which nations hold which teachings. The  nation/community  element  of  the  citation  not  only  recognizes  the  important  relationship of an Elder or Knowledge Keeper to their nation or community, it helps celebrate the nuances between different community teachings. 
+Including the Knowledge Keeper's Nation or community foregrounds the importance of relationships when it comes to Indigenous knowledge and recognizes which nations hold which teachings. The  nation/community  element  of  the  citation  not  only  recognizes  the  important  relationship of an Elder or Knowledge Keeper to their nation or community, it helps celebrate the nuances between different community teachings. 
 
 This field is plain text and limited to 255 characters.
 

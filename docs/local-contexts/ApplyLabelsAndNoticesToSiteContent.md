@@ -45,7 +45,7 @@ You can apply entire projects to content, select labels and notices from within 
 
 The *Local Contexts Projects* field allows you to apply ALL the labels and notices within a project to your content. 
 
-In the *Local Contexts Projects* field, select the project you wish to apply. If you select a project, you will not be able to select the projectʻs individual labels, since they have already been added.
+In the *Local Contexts Projects* field, select the project you wish to apply. If you select a project, you will not be able to select the project's individual labels, since they have already been added.
 
 ![Local Contexts projects field with all available projects listed](../_embeds/apply-labels-01.png)
 

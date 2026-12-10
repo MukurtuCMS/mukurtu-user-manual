@@ -16,7 +16,7 @@ There may be a need to manage or clean up taxonomy terms. Most commonly this hap
 
 1. All taxonomies can be accessed at `/admin/structure/taxonomy`
 
-    ![The entire web browswer showing the taxonomies list. The URL with /admin/strucutre/taxonomy is higlighted](../_embeds/manage-tax-01.png)
+    ![The entire web browser showing the taxonomies list. The URL with /admin/structure/taxonomy is highlighted](../_embeds/manage-tax-01.png)
 
 2. Alternatively, from the dashboard, scroll down to the **Taxonomies** section and select "Manage Taxonomies."
 

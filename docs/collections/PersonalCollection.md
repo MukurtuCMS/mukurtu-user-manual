@@ -34,7 +34,7 @@ tags:
     ![Screenshot of the Create a new personal collection field highlighted.](../_embeds/personal3.png)
 
 3. In the *Personal collection name* field, enter a name for your collection.
-4. Select a **Privacy Setting**. Personal collections can be either public or private. Private personal collections are only visible to you, while public personal collections are accessible by anyone. Privacy settings do not override assigned cultural protocols. Any items under strict protocols are only accesible to protocol members.
+4. Select a **Privacy Setting**. Personal collections can be either public or private. Private personal collections are only visible to you, while public personal collections are accessible by anyone. Privacy settings do not override assigned cultural protocols. Any items under strict protocols are only accessible to protocol members.
 
     ![Screenshot of the personal collections creation page with the Privacy settings fields highlighted.](../_embeds/personal4.png)
 
