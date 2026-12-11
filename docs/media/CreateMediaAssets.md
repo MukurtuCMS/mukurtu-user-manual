@@ -18,6 +18,7 @@ Mukurtu supports the following media types:
 - [SoundCloud embeds](./ByTypeMediaUpload/SoundCloud.md)
 - [Video files](./ByTypeMediaUpload/Video.md)
 - [YouTube and Vimeo embeds](./ByTypeMediaUpload/RemoteVideo.md)
+- [3D Models](./ByTypeMediaUpload/3DModel.md)
 
 The workflow for creating media assets varies somewhat for different media types or for bulk upload, but is generally consistent.
 
@@ -113,3 +114,9 @@ Audio files have the following optional metadata fields
 Image files have the following required metadata field.
 
 - Alternative Text - this is a required field for all images, including thumbnails
+
+### 3D Media metadata field
+
+3D media includes the option to capture a thumbnail from the media asset preview. 
+
+- Use this view to capture a thumbnail

@@ -12,9 +12,14 @@ tags:
 1. Navigate to your dashboard. Select **Add Media**. 
 2. Select the **Remote Video** link. Remote videos can be hosted by either Vimeo or YouTube.
 
-3. In the *Video URL* field, insert the full URL for a remote video asset. This should be formatted as `https://www.full.asset.link`.
+3. In the *Video URL* field, insert the full URL for a remote video asset. This should be formatted as `https://www.full.asset.link`. You can also set the start and ending time for the video using the URL.
     
     - This is a required field.
+
+    !!! tip
+        - To set a start time for your video, append `&start=` for YouTube or `&#t=` for Vimeo to your URL. The video will start playing at the time indicated.
+        - To set an end time for your video, append `&end=` to your YouTube URL. The video will end at the time indicated. Vimeo does not have a URL code to end videos.
+        - To set a start and end time for your video, append `&start=00&end=00` to your YouTube video. The clip indicated by the start and end times will play.
 
 4. The name of your remote video is automatically generated. If necessary, you can edit the name of your remote video by editing the text in the *Name* field.
 

@@ -40,7 +40,7 @@ Taxonomy term names, IDs, or UUIDs, separated by your selected multi-value delim
 
 ### Media assets 
 
-Media assets are a key element of most digital heritage items, though they are not required. Supported media types are images, documents, video, audio, and embed code. Digital heritage items can include more than one media asset, and each media asset can be a different media type. Media assets can be assigned a different cultural protocol from the digital heritage item to allow differential access to the media assets and metadata.
+Media assets are a key element of most digital heritage items, though they are not required. Supported media types are images, documents, video, audio, embed code, and 3D models. Digital heritage items can include more than one media asset, and each media asset can be a different media type. Media assets can be assigned a different cultural protocol from the digital heritage item to allow differential access to the media assets and metadata.
 
 IDs, UUIDs, or titles of the references, separated by your selected multi-value delimiter. Each title must be exact and match only one item.
 

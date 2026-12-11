@@ -18,6 +18,7 @@ Mukurtu supports several different types of media assets. These include:
 - Remote Video 
 - SoundCloud 
 - Video Files 
+- 3D Models
 
 You can apply media assets to content and taxonomic records, such as digital heritage items, dictionary words, person records, and other facets of Mukurtu. Most items do not have a limit on the number of associated media assets. 
 

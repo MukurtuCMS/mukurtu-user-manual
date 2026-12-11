@@ -48,7 +48,7 @@ Categories are high-level descriptive terms that group digital heritage items to
 
 ### Media Assets
 
-Media assets are the core element of Digital Heritage Items and can be images, documents, video, embeds, or audio files. Digital heritage items can include more than one media asset. Media assets are not required for digital heritage items. For instructions on how to add a media asset, refer to the [Create Media Assets](../media/CreateMediaAssets.md) article.
+Media assets are the core element of Digital Heritage Items and can be images, documents, video, embeds, audio files, or 3D models. Digital heritage items can include more than one media asset. Media assets are not required for digital heritage items. For instructions on how to add a media asset, refer to the [Create Media Assets](../media/CreateMediaAssets.md) article.
 
 - You can add multiple media assets by selecting more than one media asset from the media modal. 
 - To reorder your media assets, select your media assets and drag them into the order you prefer.
