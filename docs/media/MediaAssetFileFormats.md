@@ -64,7 +64,7 @@ Supported video file types: 
 - WEBM
 - OGV
 
-## 3D Media Files
+## 3D Models
 
 Support 3D media file types:
 

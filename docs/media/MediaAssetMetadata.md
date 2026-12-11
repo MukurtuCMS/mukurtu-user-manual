@@ -109,6 +109,6 @@ Transcription - A short text transcription of the audio file. This is used as t
 
 Alternative text - A short description of the image used by screen readers and displayed when the image is not loaded. This is important for accessibility. 
 
-### 3D Media
+### 3D Models
 
 Use this view as thumbnail option - An option to rotate and zoom in on the 3D media asset in order to capture a thumbnail.

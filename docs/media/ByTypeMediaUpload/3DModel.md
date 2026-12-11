@@ -9,6 +9,8 @@ tags:
 !!! roles "User roles"
     Protocol steward, contributor, community record steward, curator, language steward, language contributor 
 
+This article discusses adding 3D models as local files. 3D models provided through an iFrame embed would be included as external embeds, a remote media asset type. For more information on using external embeds, refer to our article on [External Embeds](ExternalEmbed.md).
+
 1. Navigate to your dashboard. Select **Add Media**. 
 2. Select the **3D model** link.
 3. In the **3D model** field, select the "Choose File" or "Browse" button to upload a 3D model. 
