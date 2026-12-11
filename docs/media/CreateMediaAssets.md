@@ -119,4 +119,4 @@ Image files have the following required metadata field.
 
 3D media includes the option to capture a thumbnail from the media asset preview. 
 
-- Use this view as thumbnail option
+- Use this view to capture a thumbnail

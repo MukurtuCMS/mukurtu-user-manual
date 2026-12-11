@@ -126,7 +126,7 @@ Names can be in any format that is appropriate for the content, eg: "John Smith"
 - For roundtrip, provide the ID, UUID, or title of the image, title must be exact and match only one image.
 
 ### Media Assets
-- Additional media assets can further enrich a dictionary word. Examples include photos of a plant or animal named in the word, a longer video of the word being taught, or a relevant page from a language learning book. Supported media types are images, documents, video, audio, and embed code. Dictionary words can include more than one media asset, and each media asset can be a different media type. Media assets can be assigned a different cultural protocol from the dictionary word to allow differential access to the media assets and metadata.
+- Additional media assets can further enrich a dictionary word. Examples include photos of a plant or animal named in the word, a longer video of the word being taught, or a relevant page from a language learning book. Supported media types are images, documents, video, audio, embed code, and 3D models. Dictionary words can include more than one media asset, and each media asset can be a different media type. Media assets can be assigned a different cultural protocol from the dictionary word to allow differential access to the media assets and metadata.
 
 - For roundtrip, provide the IDs, UUIDs, or titles of the media asset, separated by your selected multi-value delimiter. Each title must be exact and match only one media asset.
 

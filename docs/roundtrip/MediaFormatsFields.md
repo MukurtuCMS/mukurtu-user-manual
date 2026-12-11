@@ -185,29 +185,6 @@ You can also access this information within your site following the instructions
 |Thumbnail > File ID|Videos are usually represented by an interactive video player, with a thumbnail image used in certain contexts. When the thumbnail image is used, you can provide your own image instead of the generic thumbnail. A thumbnail image does not usually need to be provided.|The file ID or filename of the uploaded image.|
 |Thumbnail > Alternative text|   |Alt text for the thumbnail (required if a thumbnail is included).|
 
-### 3D Media 
-
-**Supported file formats:** glb, ply, stl
-
-|Field Name|Description|Format Information|
-|---|---|---|
-|**Required**|**Cannot be empty**|  |
-|3D Model|  |The file ID or filename of the uploaded file.|
-|Cultural Protocols > Protocols|   |IDs, UUIDs, or names of the cultural protocols, separated by your selected multi-value delimiter. If using names, they must be exact and match only a single protocol.|
-|Cultural Protocols > Sharing Setting|   |Either 'Any' or 'All', case insensitive.|
-|ID|Only used when updating existing media, not when creating new media.|Integer.|
-|**Required**|**Will autofill if empty**|   |
-|Name|Will autofill from the filename. his field is not usually shown to end users. While the media name can be changed, we generally recommend using the auto-filled names so that they match your other records and systems.|Plain text.|
-|UUID|A UUID will be generated on import.|UUID (e.g., 6b77cc9e-5fdf-4750-891e-e705b7bf323b) value.|
-|**Optional**|**Commonly used**|   |
-|Use this view as thumbail|||
-|Media tags|Media tags are used to label media assets to help find them within the media library. They are also used to trigger taxonomy based media content warnings.|Taxonomy term names, IDs, or UUIDs, separated by your selected multi-value delimiter. Each name must be exact and match only one term in that vocabulary. New terms will be created if they do not already exist.|
-|People|A person or people present or referenced in the 3D media asset. This is used to trigger deceased person media content warnings.|Taxonomy term names, IDs, or UUIDs, separated by your selected multi-value delimiter. Each name must be exact and match only one term in that vocabulary. New terms will be created if they do not already exist.|
-|Identifier|A unique, unambiguous reference to the media asset. Identifiers are often provided by the contributing institution or organization so the original item can be located. Examples include call numbers or accession numbers. |Plain text, maximum 255 characters.|
-|**Optional**|**Rarely used**|   |
-|Thumbnail > File ID|A thumbnail image showing the first page of the document is automatically generated and is normally used, with a generic image used in certain contexts. A thumbnail image does not usually need to be provided.|The file ID or filename of the uploaded image.|
-|Thumbnail > Alternative text|   |Alt text for the thumbnail (required if a thumbnail is included).|
-
 ## Technical Metadata Fields
 
 |Field Name|Description|Format Information|
