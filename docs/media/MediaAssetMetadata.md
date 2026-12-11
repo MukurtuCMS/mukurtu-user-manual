@@ -111,3 +111,4 @@ Alternative text - A short description of the image used by screen readers and d
 
 ### 3D Media
 
+Use this view as thumbnail option - An option to rotate and zoom in on the 3D media asset in order to capture a thumbnail.

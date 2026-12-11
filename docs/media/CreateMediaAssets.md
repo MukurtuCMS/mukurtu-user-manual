@@ -109,12 +109,14 @@ Audio files have the following optional metadata fields
 - Contributor 
 - Transcription 
 
-### 3D Media metadata field
-
-3D media includes the option to capture a thumbnail from the media asset preview. 
-
 ### Required image metadata field
 
 Image files have the following required metadata field.
 
 - Alternative Text - this is a required field for all images, including thumbnails
+
+### 3D Media metadata field
+
+3D media includes the option to capture a thumbnail from the media asset preview. 
+
+- Use this view as thumbnail option

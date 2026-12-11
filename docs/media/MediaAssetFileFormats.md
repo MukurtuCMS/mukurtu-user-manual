@@ -63,3 +63,11 @@ Supported video file types: 
 - MP4
 - WEBM
 - OGV
+
+## 3D Media Files
+
+Support 3D media file types:
+
+- GLB
+- PLY
+- STL
