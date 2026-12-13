@@ -26,11 +26,16 @@ Communities and cultural protocols share most of the same fields:
 
 - *Name*, *Description*: basic identifying information.
 - *Sharing Protocol*: the community's or protocol's own access mode.
-- *Banner Image*, *Thumbnail Image*: File ID and Alternative text for each.
+- *Banner Image*, *Thumbnail Image*: each uses two columns:
+    - *> File ID*: the image's media item, as its media ID, UUID, or name. Despite the column name, this is the media item, not the uploaded file, so import the image as media first.
+    - *> Alternative text*: updates the alt text of that media item. You need permission to edit the media item.
+
+    The columns named just *Banner Image* and *Thumbnail Image* are included in exports but not imported.
+
 - *Featured Content*: content featured on the community or protocol page.
 - *Membership Display*: whether the member list is shown publicly.
 - *Local Contexts API key*, *Local Contexts Description*: for connecting to a Local Contexts Hub project. See [Understanding the Local Contexts Hub](../local-contexts/index.md).
-- *Authored by*, *Created*, *Published*, *Locale*, *Default translation*, *ID*, *UUID*: standard metadata and identifier fields, the same as content.
+- *Authored by*, *Created*, *Published*, *Locale*, *ID*, *UUID*: standard metadata and identifier fields, the same as content. *Default translation* is included in exports but never imported.
 
 Cultural protocols also have:
 
