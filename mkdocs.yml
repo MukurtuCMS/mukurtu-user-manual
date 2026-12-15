@@ -265,7 +265,6 @@ nav:
   - Infrastructure and Maintenance:
     - infrastructure/WhyDrupal.md
     - infrastructure/SystemRequirements.md
-    - infrastructure/PHPConfiguration.md
     - infrastructure/InstallModule.md
     - site-maintenance/CheckErrorLogs.md
     - site-maintenance/ClearDrupalCaches.md
