@@ -45,3 +45,5 @@ Recommended media tools:
 - `poppler-utils` (`pdftotext` and `pdftoppm`) are installed for PDF text search and thumbnails.
 - `ffmpeg` is installed for video thumbnails.
 - PHP's `exec()` is enabled.
+
+To run Mukurtu in a container instead, see [Install Mukurtu with Docker](InstallMukurtuWithDocker.md).
