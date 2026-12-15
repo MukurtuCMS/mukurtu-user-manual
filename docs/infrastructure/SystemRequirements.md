@@ -26,6 +26,9 @@ If using Nginx make sure that:
 
 PHP 8.4 or later is required.
 
+!!! tip
+    For most Mukurtu sites to run properly, the PHP memory_limit must be set to a minimum of 196 MB. For larger sites, 256 MB is recommended. The max_execution_time should be set to a minimum of 90 or 120 seconds.
+
 A database server using the `utf8mb4` character set and `utf8mb4_general_ci` collation such as:
 
 - [MySQL](https://www.mysql.com/) 8.0 or later.
