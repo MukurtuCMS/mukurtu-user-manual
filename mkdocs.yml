@@ -126,6 +126,8 @@ nav:
       - articles/index.md
       - articles/CreateArticle.md
       - articles/ConfigureArticleBrowse.md
+    - Bulk Updates:
+    
   - Content Settings:
     - content-settings/index.md
     - content-settings/CollectionSettings.md
