@@ -126,8 +126,6 @@ nav:
       - articles/index.md
       - articles/CreateArticle.md
       - articles/ConfigureArticleBrowse.md
-    - Bulk Updates:
-    
   - Content Settings:
     - content-settings/index.md
     - content-settings/CollectionSettings.md
@@ -252,6 +250,10 @@ nav:
       - roundtrip/ExportingContent.md
       - roundtrip/ExportingMedia.md
       - roundtrip/ExportingTaxonomies.md
+  - Bulk Updates:
+    - bulk-updates/index.md
+    - bulk-updates/BulkUpdateContent.md
+    - bulk-updates/BulkUpdateMedia.md
   - Mukurtu 3 Migration:
     - migration/index.md
     - Pre-Migration:

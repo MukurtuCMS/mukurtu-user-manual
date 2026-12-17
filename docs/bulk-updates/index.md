@@ -12,5 +12,6 @@ Content and media can be bulk updated by users with editing permissions who are 
 
 For more information on bulk updating content and media, refer to:
 
-- Bulk update content
-- Bulk update media
+- [Bulk update content](BulkUpdateContent.md)
+- [Bulk update media](BulkUpdateMedia.md)
+- 
