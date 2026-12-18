@@ -48,11 +48,15 @@ The **Action menu** allows users to select from a list of several bulk actions. 
 - Change Sharing Setting - change the Sharing Setting of the content
 - Edit items one by one - individually bulk edit content in-site 
 
+![Screenshot of the bulk update page with the Action menu highlighted.](../_embeds/bulk5.png)
+
 ### Add to Collection
 
 1. Using the checkboxes to the left, select the content you want to add to a collection.
 2. Select the **Add to Collection** option from the **Action** menu.
 3. Select the "Apply to selected items" button.
+
+
 
 ## Update content
 
