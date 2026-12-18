@@ -16,7 +16,7 @@ Select the type of content you want to update. In this example we will be updati
 
 ![Screenshot of the bulk update content page with digital heritage items highlighted.](../_embeds/bulk2.png)
 
-## Configure bulk updates
+## Filter content
 
 You can use the **Search** toolbar to filter your content by 
 
@@ -34,56 +34,31 @@ You can use the **Search** toolbar to filter your content by
 
 Select any desired filters, then select the "Search" button.
 
-Expand the **Columns** section to select the fields you want to display for bulk editing. 
+## Action menu
 
-![Screenshot of the bulk update page with the columns section highlighted.](../_embeds/bulk3.png)
+The **Action menu** allows users to select from a list of several bulk actions. These include:
 
-Any options you choose are saved for next time. The following columns are displayed by default on all content types:
+- Add to Collection - adds the selected content to a Collection.
+- Remove from Collection - removes the selected content from a Collection.
+- Add to Word List - adds the selected content to a Word List
+- Remove from Word List - removes the selected content from a Word List
+- Modify field values - modifies selected field values in bulk (For instance, if you need to change the name or spelling of a **Source** or **Location** field. This option modifies all content to reflect the same value.)
+- Add Cultural Protocol - adds a Cultural Protocol to the content
+- Remove Cultural Protocol - removes a Cultural Protocol from the content
+- Change Sharing Setting - change the Sharing Setting of the content
+- Edit items one by one - individually bulk edit content in-site 
 
-- Translation language
-- Community
-- Cultural Protocols
-- Status
-- Sharing Setting
-- Updated
+### Add to Collection
 
-The following fields can be selected for the following content types:
+1. Using the checkboxes to the left, select the content you want to add to a collection.
+2. Select the **Add to Collection** option from the **Action** menu.
+3. Select the "Apply to selected items" button.
 
-|Digital Heritage Items|Dictionary Words|Person Records|Place Records|Collections|Word Lists|
-|---|---|---|---|---|---|
-|Category|Alternate Spelling
-|Contributor|
-|Creative Commons Licenses
-|Creator
-|Cultural Narrative
-|Date Description
-|Description
-|External Links
-|Format
-|Identifier
-|Keywords
-|Language
-|Local Contexts Labels and Notices
-|Local Contexts Projects
-|Location
-|Location Description
-|Map Points
-|Media Assets
-|Original Date
-|People
-|Publisher
-|Related Content
-|Rights and Usage
-|Rights Statements
-|Source
-|Subject
-|Summary
-|Traditional Knowledge
-|Transcription
-|Type
+## Update content
 
-Select "Apply columns" to apply your column selections.
+1. Using the checkboxes to the left, select the content you want to update.
+2. Select the bulk action you want to perform from the **Action menu**. Then select the "Apply to selected items" button.
 
-![Screenshot of the columns section expanded with the apply columns button highlighted.](../_embeds/bulk4.png)
+
 
 

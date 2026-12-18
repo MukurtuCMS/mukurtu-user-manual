@@ -252,6 +252,7 @@ nav:
       - roundtrip/ExportingTaxonomies.md
   - Bulk Updates:
     - bulk-updates/index.md
+    - bulk-updates/ConfigureBulkUpdate.md
     - bulk-updates/BulkUpdateContent.md
     - bulk-updates/BulkUpdateMedia.md
   - Mukurtu 3 Migration:
